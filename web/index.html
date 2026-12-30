@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>PokéKit · Toolbox</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#tools"><svg aria-hidden="true"><use href="art.svg#pack"/></svg>PokéKit</a>
+      <nav aria-label="Main">
+        <a href="#tools" id="nav-tools" aria-current="page"><i data-icon="grid"></i>Toolbox</a>
+        <a href="#history" id="nav-history"><i data-icon="history"></i>Run history</a>
+      </nav>
+      <div class="head-actions">
+        <button id="device" class="device" title="Phone connection and setup checks">
+          <span class="dot"></span><span id="model">Checking device</span><i data-icon="down"></i>
+        </button>
+        <button id="help" class="icon-button" aria-label="Quick guide" title="Quick guide"><i data-icon="help"></i></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="offline" role="alert" class="notice warning" hidden>Can't reach PokéKit. Check the local server. A run may still be active.</div>
+    <div id="marker" role="alert" class="notice warning" hidden>The STOP file is present. Remove it from the project folder when you are ready to run.</div>
+    <a id="active-run" class="notice link" href="#tools" hidden>A run is active. Return to the live controls<i data-icon="arrow"></i></a>
+    <div id="tools">
+      <h1 class="sr">Toolbox</h1>
+      <div class="tools" role="group" aria-label="Choose a tool">
+        <button data-tool="rename" aria-pressed="true">
+          <svg class="scene" aria-hidden="true"><use href="art.svg#rename-scene"/></svg>
+          <svg class="sprite" aria-hidden="true"><use href="art.svg#pencil"/></svg>
+          <span class="choice"><i data-icon="check"></i></span>
+          <span class="tool-name">IV Renamer</span>
+        </button>
+        <button data-tool="open" aria-pressed="false">
+          <svg class="scene" aria-hidden="true"><use href="art.svg#open-scene"/></svg>
+          <svg class="sprite" aria-hidden="true"><use href="art.svg#present"/></svg>
+          <span class="choice"><i data-icon="check"></i></span>
+          <span class="tool-name">Open gifts</span>
+        </button>
+        <button data-tool="send" aria-pressed="false">
+          <svg class="scene" aria-hidden="true"><use href="art.svg#send-scene"/></svg>
+          <svg class="sprite" aria-hidden="true"><use href="art.svg#letter"/></svg>
+          <span class="choice"><i data-icon="check"></i></span>
+          <span class="tool-name">Send gifts</span>
+        </button>
+        <button data-tool="combined" aria-pressed="false">
+          <svg class="scene" aria-hidden="true"><use href="art.svg#combined-scene"/></svg>
+          <svg class="sprite" aria-hidden="true"><use href="art.svg#exchange"/></svg>
+          <span class="choice"><i data-icon="check"></i></span>
+          <span class="tool-name">Open &amp; send</span>
+        </button>
+      </div>
+      <div id="run-alert" class="notice warning" role="alert" hidden></div>
+
+      <div class="workspace" id="rename">
+        <form class="panel setup" id="rename-form">
+          <h2><i data-icon="sliders"></i>Run settings</h2>
+          <fieldset id="options">
+            <legend class="sr">Rename options</legend>
+            <div class="mode" role="group" aria-label="Run mode">
+              <label><input type="radio" name="mode" value="preview" checked><span><i data-icon="eye"></i>Preview</span></label>
+              <label><input type="radio" name="mode" value="apply"><span><i data-icon="edit"></i>Rename</span></label>
+            </div>
+            <div class="row limit-row">
+              <label for="limit">Pokémon limit</label>
+              <div class="limit-controls">
+                <div class="stepper">
+                  <button type="button" id="decrement" aria-label="Decrease limit"><i data-icon="minus"></i></button>
+                  <input id="limit" type="number" inputmode="numeric" min="1" max="10000" value="10" required>
+                  <button type="button" id="increment" aria-label="Increase limit"><i data-icon="plus"></i></button>
+                </div>
+                <label class="checkbox"><input id="unlimited" type="checkbox">No limit</label>
+              </div>
+            </div>
+            <label class="row switch-row" for="continuous">
+              <span>Continuous mode<small>Wait for new Pokémon after a batch ends.</small></span>
+              <input type="checkbox" class="switch" id="continuous" role="switch">
+            </label>
+            <label class="row" id="verify-row" hidden>Verify saves
+              <select id="verify"><option value="visual">Visual + editor fallback</option><option value="editor">Always use editor</option></select>
+            </label>
+          </fieldset>
+          <div class="bottom">
+            <p class="hint"><i data-icon="mobile"></i><span id="start-hint">Open the first Pokémon’s detail page on your phone.</span></p>
+            <button type="submit" id="start" class="primary" disabled><i data-icon="play"></i>Start preview</button>
+            <button type="button" id="stop" class="primary danger" hidden><i data-icon="stop"></i>Stop run</button>
+          </div>
+        </form>
+
+        <section class="panel preview" id="example">
+          <div class="title-row">
+            <h2><i data-icon="tag"></i>Example nickname</h2>
+            <button class="link" id="shuffle" title="Show another example"><i data-icon="shuffle"></i>Shuffle</button>
+          </div>
+          <div class="example-name" aria-live="polite">
+            <span id="before"></span><i data-icon="arrow"></i><strong id="after"></strong>
+          </div>
+          <div id="stats">
+            <div class="stat"><span>Attack</span><div class="track"></div><b></b></div>
+            <div class="stat"><span>Defense</span><div class="track"></div><b></b></div>
+            <div class="stat"><span>HP</span><div class="track"></div><b></b></div>
+          </div>
+          <p class="description"><i data-icon="info"></i><span>Names combine species, gender and IV percentage. Existing nicknames are kept.</span></p>
+        </section>
+
+        <section id="live" class="panel" hidden>
+          <div class="title-row"><h2><i data-icon="list"></i><span id="live-title">Run progress</span></h2>
+            <span id="runtime"></span>
+          </div>
+          <div id="counts" class="counts"></div>
+          <div class="notice" id="run-limits" role="status" hidden></div>
+          <p id="run-message" role="status"></p>
+          <div id="log"></div>
+          <button class="link" id="dismiss" hidden>Close results<i data-icon="x"></i></button>
+        </section>
+      </div>
+
+      <div class="workspace" id="gifts" hidden>
+        <section class="panel setup">
+          <h2><i data-icon="sliders"></i><span id="gift-title"></span></h2>
+          <fieldset id="gift-options">
+            <legend class="sr">Gift options</legend>
+            <div class="mode" id="gift-mode" role="group" aria-label="Gift mode">
+              <label><input id="automatic" type="radio" name="gift-mode" checked><span><i data-icon="bolt"></i>Automatic</span></label>
+              <label><input id="single" type="radio" name="gift-mode"><span><i data-icon="eye"></i>Single gift</span></label>
+            </div>
+            <div class="row limit-row" id="friend-count">
+              <label for="friends">Friend limit</label>
+              <div class="limit-controls">
+                <div class="stepper">
+                  <button type="button" id="less" aria-label="Decrease friend limit"><i data-icon="minus"></i></button>
+                  <input id="friends" type="number" inputmode="numeric" min="1" max="1000" value="10" required>
+                  <button type="button" id="more-friends" aria-label="Increase friend limit"><i data-icon="plus"></i></button>
+                </div>
+                <label class="checkbox"><input id="all-friends" type="checkbox">No limit</label>
+              </div>
+            </div>
+            <label class="row switch-row" id="sticker-row" hidden>
+              <span>Include a sticker<small id="sticker-info"></small></span>
+              <input id="sticker" type="checkbox" class="switch" role="switch">
+            </label>
+          </fieldset>
+          <ol id="instructions" hidden></ol>
+          <div class="bottom">
+            <p class="hint" id="batch-hint"><i data-icon="mobile"></i><span></span></p>
+            <p id="gift-note" class="description"></p>
+            <div id="gift-outcome" class="notice" role="status" hidden></div>
+            <label id="review-check" class="checkbox" hidden><input type="checkbox" id="approved"><span></span></label>
+            <button type="button" id="start-batch" class="primary" disabled><i data-icon="play"></i><span></span></button>
+            <button type="button" id="stop-batch" class="primary danger" hidden><i data-icon="stop"></i>Stop run</button>
+            <div class="confirm-row" id="single-actions" hidden>
+              <button id="scan" class="primary"><i data-icon="scan"></i>Scan postcard</button>
+              <button id="confirm-gift" class="primary" hidden></button>
+            </div>
+          </div>
+        </section>
+        <section class="panel" id="plan">
+          <h2><i data-icon="list"></i>What will happen</h2>
+          <ol id="sequence"></ol>
+          <p class="description"><i data-icon="shield"></i>PokéKit marks name mismatches as Unverified and moves on. It stops if the screen is unclear.</p>
+        </section>
+        <section class="panel postcard" id="postcard-panel" hidden>
+          <div class="title-row"><h2><i data-icon="mail"></i>Postcard preview</h2>
+            <button class="link" id="zoom" hidden>Enlarge</button>
+            <button class="icon-button" id="clear" title="Clear postcard preview" aria-label="Clear postcard preview" hidden><i data-icon="x"></i></button>
+          </div>
+          <div id="slot">
+            <div id="placeholder">
+              <svg aria-hidden="true"><use href="art.svg#letter"/></svg>
+              <strong>Waiting for a postcard</strong>
+              <p>Scan the gift to review it here.</p>
+            </div>
+            <img id="postcard" alt="The current gift on your phone" hidden>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="panel history" id="history">
+      <div class="title-row">
+        <h2><i data-icon="history"></i><span id="history-title">Recent runs</span></h2>
+        <a href="#history" id="all" class="link">View all<i data-icon="arrow"></i></a>
+        <div id="filters" hidden>
+          <select id="filter" aria-label="Filter by tool">
+            <option value="all">All tools</option><option value="rename">IV Renamer</option>
+            <option value="open">Open gifts</option><option value="send">Send gifts</option>
+            <option value="combined">Open &amp; send</option>
+          </select>
+          <button class="icon-button" id="reload" aria-label="Refresh history"><i data-icon="refresh"></i></button>
+        </div>
+      </div>
+      <div id="run-list"></div>
+      <button id="more" class="link" hidden>Show more runs<i data-icon="down"></i></button>
+    </section>
+  </main>
+
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="title-row">
+      <h2 id="dialog-title"></h2>
+      <button class="icon-button" id="close" aria-label="Close"><i data-icon="x"></i></button>
+    </div>
+    <div id="content"></div>
+  </dialog>
+  <noscript>Enable JavaScript to use the local tools.</noscript>
+</body>
+</html>

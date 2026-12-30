@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a new workflow or an improvement to an existing tool.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use fictional examples. Keep screenshots, logs, OCR output, trainer
+        identities, locations, device identifiers and secrets out of public issues.
+        Report vulnerabilities privately through **Security → Report a vulnerability**.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and where the current workflow gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What should PokéKit do?
+      description: For phone actions, explain what should require confirmation and when the app should skip or stop.
+    validations:
+      required: true

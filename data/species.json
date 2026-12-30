@@ -1,0 +1,5127 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "gender_rate": 1
+  },
+  {
+    "id": 2,
+    "name": "Ivysaur",
+    "gender_rate": 1
+  },
+  {
+    "id": 3,
+    "name": "Venusaur",
+    "gender_rate": 1
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "gender_rate": 1
+  },
+  {
+    "id": 5,
+    "name": "Charmeleon",
+    "gender_rate": 1
+  },
+  {
+    "id": 6,
+    "name": "Charizard",
+    "gender_rate": 1
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "gender_rate": 1
+  },
+  {
+    "id": 8,
+    "name": "Wartortle",
+    "gender_rate": 1
+  },
+  {
+    "id": 9,
+    "name": "Blastoise",
+    "gender_rate": 1
+  },
+  {
+    "id": 10,
+    "name": "Caterpie",
+    "gender_rate": 4
+  },
+  {
+    "id": 11,
+    "name": "Metapod",
+    "gender_rate": 4
+  },
+  {
+    "id": 12,
+    "name": "Butterfree",
+    "gender_rate": 4
+  },
+  {
+    "id": 13,
+    "name": "Weedle",
+    "gender_rate": 4
+  },
+  {
+    "id": 14,
+    "name": "Kakuna",
+    "gender_rate": 4
+  },
+  {
+    "id": 15,
+    "name": "Beedrill",
+    "gender_rate": 4
+  },
+  {
+    "id": 16,
+    "name": "Pidgey",
+    "gender_rate": 4
+  },
+  {
+    "id": 17,
+    "name": "Pidgeotto",
+    "gender_rate": 4
+  },
+  {
+    "id": 18,
+    "name": "Pidgeot",
+    "gender_rate": 4
+  },
+  {
+    "id": 19,
+    "name": "Rattata",
+    "gender_rate": 4
+  },
+  {
+    "id": 20,
+    "name": "Raticate",
+    "gender_rate": 4
+  },
+  {
+    "id": 21,
+    "name": "Spearow",
+    "gender_rate": 4
+  },
+  {
+    "id": 22,
+    "name": "Fearow",
+    "gender_rate": 4
+  },
+  {
+    "id": 23,
+    "name": "Ekans",
+    "gender_rate": 4
+  },
+  {
+    "id": 24,
+    "name": "Arbok",
+    "gender_rate": 4
+  },
+  {
+    "id": 25,
+    "name": "Pikachu",
+    "gender_rate": 4
+  },
+  {
+    "id": 26,
+    "name": "Raichu",
+    "gender_rate": 4
+  },
+  {
+    "id": 27,
+    "name": "Sandshrew",
+    "gender_rate": 4
+  },
+  {
+    "id": 28,
+    "name": "Sandslash",
+    "gender_rate": 4
+  },
+  {
+    "id": 29,
+    "name": "Nidoran♀",
+    "gender_rate": 8
+  },
+  {
+    "id": 30,
+    "name": "Nidorina",
+    "gender_rate": 8
+  },
+  {
+    "id": 31,
+    "name": "Nidoqueen",
+    "gender_rate": 8
+  },
+  {
+    "id": 32,
+    "name": "Nidoran♂",
+    "gender_rate": 0
+  },
+  {
+    "id": 33,
+    "name": "Nidorino",
+    "gender_rate": 0
+  },
+  {
+    "id": 34,
+    "name": "Nidoking",
+    "gender_rate": 0
+  },
+  {
+    "id": 35,
+    "name": "Clefairy",
+    "gender_rate": 6
+  },
+  {
+    "id": 36,
+    "name": "Clefable",
+    "gender_rate": 6
+  },
+  {
+    "id": 37,
+    "name": "Vulpix",
+    "gender_rate": 6
+  },
+  {
+    "id": 38,
+    "name": "Ninetales",
+    "gender_rate": 6
+  },
+  {
+    "id": 39,
+    "name": "Jigglypuff",
+    "gender_rate": 6
+  },
+  {
+    "id": 40,
+    "name": "Wigglytuff",
+    "gender_rate": 6
+  },
+  {
+    "id": 41,
+    "name": "Zubat",
+    "gender_rate": 4
+  },
+  {
+    "id": 42,
+    "name": "Golbat",
+    "gender_rate": 4
+  },
+  {
+    "id": 43,
+    "name": "Oddish",
+    "gender_rate": 4
+  },
+  {
+    "id": 44,
+    "name": "Gloom",
+    "gender_rate": 4
+  },
+  {
+    "id": 45,
+    "name": "Vileplume",
+    "gender_rate": 4
+  },
+  {
+    "id": 46,
+    "name": "Paras",
+    "gender_rate": 4
+  },
+  {
+    "id": 47,
+    "name": "Parasect",
+    "gender_rate": 4
+  },
+  {
+    "id": 48,
+    "name": "Venonat",
+    "gender_rate": 4
+  },
+  {
+    "id": 49,
+    "name": "Venomoth",
+    "gender_rate": 4
+  },
+  {
+    "id": 50,
+    "name": "Diglett",
+    "gender_rate": 4
+  },
+  {
+    "id": 51,
+    "name": "Dugtrio",
+    "gender_rate": 4
+  },
+  {
+    "id": 52,
+    "name": "Meowth",
+    "gender_rate": 4
+  },
+  {
+    "id": 53,
+    "name": "Persian",
+    "gender_rate": 4
+  },
+  {
+    "id": 54,
+    "name": "Psyduck",
+    "gender_rate": 4
+  },
+  {
+    "id": 55,
+    "name": "Golduck",
+    "gender_rate": 4
+  },
+  {
+    "id": 56,
+    "name": "Mankey",
+    "gender_rate": 4
+  },
+  {
+    "id": 57,
+    "name": "Primeape",
+    "gender_rate": 4
+  },
+  {
+    "id": 58,
+    "name": "Growlithe",
+    "gender_rate": 2
+  },
+  {
+    "id": 59,
+    "name": "Arcanine",
+    "gender_rate": 2
+  },
+  {
+    "id": 60,
+    "name": "Poliwag",
+    "gender_rate": 4
+  },
+  {
+    "id": 61,
+    "name": "Poliwhirl",
+    "gender_rate": 4
+  },
+  {
+    "id": 62,
+    "name": "Poliwrath",
+    "gender_rate": 4
+  },
+  {
+    "id": 63,
+    "name": "Abra",
+    "gender_rate": 2
+  },
+  {
+    "id": 64,
+    "name": "Kadabra",
+    "gender_rate": 2
+  },
+  {
+    "id": 65,
+    "name": "Alakazam",
+    "gender_rate": 2
+  },
+  {
+    "id": 66,
+    "name": "Machop",
+    "gender_rate": 2
+  },
+  {
+    "id": 67,
+    "name": "Machoke",
+    "gender_rate": 2
+  },
+  {
+    "id": 68,
+    "name": "Machamp",
+    "gender_rate": 2
+  },
+  {
+    "id": 69,
+    "name": "Bellsprout",
+    "gender_rate": 4
+  },
+  {
+    "id": 70,
+    "name": "Weepinbell",
+    "gender_rate": 4
+  },
+  {
+    "id": 71,
+    "name": "Victreebel",
+    "gender_rate": 4
+  },
+  {
+    "id": 72,
+    "name": "Tentacool",
+    "gender_rate": 4
+  },
+  {
+    "id": 73,
+    "name": "Tentacruel",
+    "gender_rate": 4
+  },
+  {
+    "id": 74,
+    "name": "Geodude",
+    "gender_rate": 4
+  },
+  {
+    "id": 75,
+    "name": "Graveler",
+    "gender_rate": 4
+  },
+  {
+    "id": 76,
+    "name": "Golem",
+    "gender_rate": 4
+  },
+  {
+    "id": 77,
+    "name": "Ponyta",
+    "gender_rate": 4
+  },
+  {
+    "id": 78,
+    "name": "Rapidash",
+    "gender_rate": 4
+  },
+  {
+    "id": 79,
+    "name": "Slowpoke",
+    "gender_rate": 4
+  },
+  {
+    "id": 80,
+    "name": "Slowbro",
+    "gender_rate": 4
+  },
+  {
+    "id": 81,
+    "name": "Magnemite",
+    "gender_rate": -1
+  },
+  {
+    "id": 82,
+    "name": "Magneton",
+    "gender_rate": -1
+  },
+  {
+    "id": 83,
+    "name": "Farfetch’d",
+    "gender_rate": 4
+  },
+  {
+    "id": 84,
+    "name": "Doduo",
+    "gender_rate": 4
+  },
+  {
+    "id": 85,
+    "name": "Dodrio",
+    "gender_rate": 4
+  },
+  {
+    "id": 86,
+    "name": "Seel",
+    "gender_rate": 4
+  },
+  {
+    "id": 87,
+    "name": "Dewgong",
+    "gender_rate": 4
+  },
+  {
+    "id": 88,
+    "name": "Grimer",
+    "gender_rate": 4
+  },
+  {
+    "id": 89,
+    "name": "Muk",
+    "gender_rate": 4
+  },
+  {
+    "id": 90,
+    "name": "Shellder",
+    "gender_rate": 4
+  },
+  {
+    "id": 91,
+    "name": "Cloyster",
+    "gender_rate": 4
+  },
+  {
+    "id": 92,
+    "name": "Gastly",
+    "gender_rate": 4
+  },
+  {
+    "id": 93,
+    "name": "Haunter",
+    "gender_rate": 4
+  },
+  {
+    "id": 94,
+    "name": "Gengar",
+    "gender_rate": 4
+  },
+  {
+    "id": 95,
+    "name": "Onix",
+    "gender_rate": 4
+  },
+  {
+    "id": 96,
+    "name": "Drowzee",
+    "gender_rate": 4
+  },
+  {
+    "id": 97,
+    "name": "Hypno",
+    "gender_rate": 4
+  },
+  {
+    "id": 98,
+    "name": "Krabby",
+    "gender_rate": 4
+  },
+  {
+    "id": 99,
+    "name": "Kingler",
+    "gender_rate": 4
+  },
+  {
+    "id": 100,
+    "name": "Voltorb",
+    "gender_rate": -1
+  },
+  {
+    "id": 101,
+    "name": "Electrode",
+    "gender_rate": -1
+  },
+  {
+    "id": 102,
+    "name": "Exeggcute",
+    "gender_rate": 4
+  },
+  {
+    "id": 103,
+    "name": "Exeggutor",
+    "gender_rate": 4
+  },
+  {
+    "id": 104,
+    "name": "Cubone",
+    "gender_rate": 4
+  },
+  {
+    "id": 105,
+    "name": "Marowak",
+    "gender_rate": 4
+  },
+  {
+    "id": 106,
+    "name": "Hitmonlee",
+    "gender_rate": 0
+  },
+  {
+    "id": 107,
+    "name": "Hitmonchan",
+    "gender_rate": 0
+  },
+  {
+    "id": 108,
+    "name": "Lickitung",
+    "gender_rate": 4
+  },
+  {
+    "id": 109,
+    "name": "Koffing",
+    "gender_rate": 4
+  },
+  {
+    "id": 110,
+    "name": "Weezing",
+    "gender_rate": 4
+  },
+  {
+    "id": 111,
+    "name": "Rhyhorn",
+    "gender_rate": 4
+  },
+  {
+    "id": 112,
+    "name": "Rhydon",
+    "gender_rate": 4
+  },
+  {
+    "id": 113,
+    "name": "Chansey",
+    "gender_rate": 8
+  },
+  {
+    "id": 114,
+    "name": "Tangela",
+    "gender_rate": 4
+  },
+  {
+    "id": 115,
+    "name": "Kangaskhan",
+    "gender_rate": 8
+  },
+  {
+    "id": 116,
+    "name": "Horsea",
+    "gender_rate": 4
+  },
+  {
+    "id": 117,
+    "name": "Seadra",
+    "gender_rate": 4
+  },
+  {
+    "id": 118,
+    "name": "Goldeen",
+    "gender_rate": 4
+  },
+  {
+    "id": 119,
+    "name": "Seaking",
+    "gender_rate": 4
+  },
+  {
+    "id": 120,
+    "name": "Staryu",
+    "gender_rate": -1
+  },
+  {
+    "id": 121,
+    "name": "Starmie",
+    "gender_rate": -1
+  },
+  {
+    "id": 122,
+    "name": "Mr. Mime",
+    "gender_rate": 4
+  },
+  {
+    "id": 123,
+    "name": "Scyther",
+    "gender_rate": 4
+  },
+  {
+    "id": 124,
+    "name": "Jynx",
+    "gender_rate": 8
+  },
+  {
+    "id": 125,
+    "name": "Electabuzz",
+    "gender_rate": 2
+  },
+  {
+    "id": 126,
+    "name": "Magmar",
+    "gender_rate": 2
+  },
+  {
+    "id": 127,
+    "name": "Pinsir",
+    "gender_rate": 4
+  },
+  {
+    "id": 128,
+    "name": "Tauros",
+    "gender_rate": 0
+  },
+  {
+    "id": 129,
+    "name": "Magikarp",
+    "gender_rate": 4
+  },
+  {
+    "id": 130,
+    "name": "Gyarados",
+    "gender_rate": 4
+  },
+  {
+    "id": 131,
+    "name": "Lapras",
+    "gender_rate": 4
+  },
+  {
+    "id": 132,
+    "name": "Ditto",
+    "gender_rate": -1
+  },
+  {
+    "id": 133,
+    "name": "Eevee",
+    "gender_rate": 1
+  },
+  {
+    "id": 134,
+    "name": "Vaporeon",
+    "gender_rate": 1
+  },
+  {
+    "id": 135,
+    "name": "Jolteon",
+    "gender_rate": 1
+  },
+  {
+    "id": 136,
+    "name": "Flareon",
+    "gender_rate": 1
+  },
+  {
+    "id": 137,
+    "name": "Porygon",
+    "gender_rate": -1
+  },
+  {
+    "id": 138,
+    "name": "Omanyte",
+    "gender_rate": 1
+  },
+  {
+    "id": 139,
+    "name": "Omastar",
+    "gender_rate": 1
+  },
+  {
+    "id": 140,
+    "name": "Kabuto",
+    "gender_rate": 1
+  },
+  {
+    "id": 141,
+    "name": "Kabutops",
+    "gender_rate": 1
+  },
+  {
+    "id": 142,
+    "name": "Aerodactyl",
+    "gender_rate": 1
+  },
+  {
+    "id": 143,
+    "name": "Snorlax",
+    "gender_rate": 1
+  },
+  {
+    "id": 144,
+    "name": "Articuno",
+    "gender_rate": -1
+  },
+  {
+    "id": 145,
+    "name": "Zapdos",
+    "gender_rate": -1
+  },
+  {
+    "id": 146,
+    "name": "Moltres",
+    "gender_rate": -1
+  },
+  {
+    "id": 147,
+    "name": "Dratini",
+    "gender_rate": 4
+  },
+  {
+    "id": 148,
+    "name": "Dragonair",
+    "gender_rate": 4
+  },
+  {
+    "id": 149,
+    "name": "Dragonite",
+    "gender_rate": 4
+  },
+  {
+    "id": 150,
+    "name": "Mewtwo",
+    "gender_rate": -1
+  },
+  {
+    "id": 151,
+    "name": "Mew",
+    "gender_rate": -1
+  },
+  {
+    "id": 152,
+    "name": "Chikorita",
+    "gender_rate": 1
+  },
+  {
+    "id": 153,
+    "name": "Bayleef",
+    "gender_rate": 1
+  },
+  {
+    "id": 154,
+    "name": "Meganium",
+    "gender_rate": 1
+  },
+  {
+    "id": 155,
+    "name": "Cyndaquil",
+    "gender_rate": 1
+  },
+  {
+    "id": 156,
+    "name": "Quilava",
+    "gender_rate": 1
+  },
+  {
+    "id": 157,
+    "name": "Typhlosion",
+    "gender_rate": 1
+  },
+  {
+    "id": 158,
+    "name": "Totodile",
+    "gender_rate": 1
+  },
+  {
+    "id": 159,
+    "name": "Croconaw",
+    "gender_rate": 1
+  },
+  {
+    "id": 160,
+    "name": "Feraligatr",
+    "gender_rate": 1
+  },
+  {
+    "id": 161,
+    "name": "Sentret",
+    "gender_rate": 4
+  },
+  {
+    "id": 162,
+    "name": "Furret",
+    "gender_rate": 4
+  },
+  {
+    "id": 163,
+    "name": "Hoothoot",
+    "gender_rate": 4
+  },
+  {
+    "id": 164,
+    "name": "Noctowl",
+    "gender_rate": 4
+  },
+  {
+    "id": 165,
+    "name": "Ledyba",
+    "gender_rate": 4
+  },
+  {
+    "id": 166,
+    "name": "Ledian",
+    "gender_rate": 4
+  },
+  {
+    "id": 167,
+    "name": "Spinarak",
+    "gender_rate": 4
+  },
+  {
+    "id": 168,
+    "name": "Ariados",
+    "gender_rate": 4
+  },
+  {
+    "id": 169,
+    "name": "Crobat",
+    "gender_rate": 4
+  },
+  {
+    "id": 170,
+    "name": "Chinchou",
+    "gender_rate": 4
+  },
+  {
+    "id": 171,
+    "name": "Lanturn",
+    "gender_rate": 4
+  },
+  {
+    "id": 172,
+    "name": "Pichu",
+    "gender_rate": 4
+  },
+  {
+    "id": 173,
+    "name": "Cleffa",
+    "gender_rate": 6
+  },
+  {
+    "id": 174,
+    "name": "Igglybuff",
+    "gender_rate": 6
+  },
+  {
+    "id": 175,
+    "name": "Togepi",
+    "gender_rate": 1
+  },
+  {
+    "id": 176,
+    "name": "Togetic",
+    "gender_rate": 1
+  },
+  {
+    "id": 177,
+    "name": "Natu",
+    "gender_rate": 4
+  },
+  {
+    "id": 178,
+    "name": "Xatu",
+    "gender_rate": 4
+  },
+  {
+    "id": 179,
+    "name": "Mareep",
+    "gender_rate": 4
+  },
+  {
+    "id": 180,
+    "name": "Flaaffy",
+    "gender_rate": 4
+  },
+  {
+    "id": 181,
+    "name": "Ampharos",
+    "gender_rate": 4
+  },
+  {
+    "id": 182,
+    "name": "Bellossom",
+    "gender_rate": 4
+  },
+  {
+    "id": 183,
+    "name": "Marill",
+    "gender_rate": 4
+  },
+  {
+    "id": 184,
+    "name": "Azumarill",
+    "gender_rate": 4
+  },
+  {
+    "id": 185,
+    "name": "Sudowoodo",
+    "gender_rate": 4
+  },
+  {
+    "id": 186,
+    "name": "Politoed",
+    "gender_rate": 4
+  },
+  {
+    "id": 187,
+    "name": "Hoppip",
+    "gender_rate": 4
+  },
+  {
+    "id": 188,
+    "name": "Skiploom",
+    "gender_rate": 4
+  },
+  {
+    "id": 189,
+    "name": "Jumpluff",
+    "gender_rate": 4
+  },
+  {
+    "id": 190,
+    "name": "Aipom",
+    "gender_rate": 4
+  },
+  {
+    "id": 191,
+    "name": "Sunkern",
+    "gender_rate": 4
+  },
+  {
+    "id": 192,
+    "name": "Sunflora",
+    "gender_rate": 4
+  },
+  {
+    "id": 193,
+    "name": "Yanma",
+    "gender_rate": 4
+  },
+  {
+    "id": 194,
+    "name": "Wooper",
+    "gender_rate": 4
+  },
+  {
+    "id": 195,
+    "name": "Quagsire",
+    "gender_rate": 4
+  },
+  {
+    "id": 196,
+    "name": "Espeon",
+    "gender_rate": 1
+  },
+  {
+    "id": 197,
+    "name": "Umbreon",
+    "gender_rate": 1
+  },
+  {
+    "id": 198,
+    "name": "Murkrow",
+    "gender_rate": 4
+  },
+  {
+    "id": 199,
+    "name": "Slowking",
+    "gender_rate": 4
+  },
+  {
+    "id": 200,
+    "name": "Misdreavus",
+    "gender_rate": 4
+  },
+  {
+    "id": 201,
+    "name": "Unown",
+    "gender_rate": -1
+  },
+  {
+    "id": 202,
+    "name": "Wobbuffet",
+    "gender_rate": 4
+  },
+  {
+    "id": 203,
+    "name": "Girafarig",
+    "gender_rate": 4
+  },
+  {
+    "id": 204,
+    "name": "Pineco",
+    "gender_rate": 4
+  },
+  {
+    "id": 205,
+    "name": "Forretress",
+    "gender_rate": 4
+  },
+  {
+    "id": 206,
+    "name": "Dunsparce",
+    "gender_rate": 4
+  },
+  {
+    "id": 207,
+    "name": "Gligar",
+    "gender_rate": 4
+  },
+  {
+    "id": 208,
+    "name": "Steelix",
+    "gender_rate": 4
+  },
+  {
+    "id": 209,
+    "name": "Snubbull",
+    "gender_rate": 6
+  },
+  {
+    "id": 210,
+    "name": "Granbull",
+    "gender_rate": 6
+  },
+  {
+    "id": 211,
+    "name": "Qwilfish",
+    "gender_rate": 4
+  },
+  {
+    "id": 212,
+    "name": "Scizor",
+    "gender_rate": 4
+  },
+  {
+    "id": 213,
+    "name": "Shuckle",
+    "gender_rate": 4
+  },
+  {
+    "id": 214,
+    "name": "Heracross",
+    "gender_rate": 4
+  },
+  {
+    "id": 215,
+    "name": "Sneasel",
+    "gender_rate": 4
+  },
+  {
+    "id": 216,
+    "name": "Teddiursa",
+    "gender_rate": 4
+  },
+  {
+    "id": 217,
+    "name": "Ursaring",
+    "gender_rate": 4
+  },
+  {
+    "id": 218,
+    "name": "Slugma",
+    "gender_rate": 4
+  },
+  {
+    "id": 219,
+    "name": "Magcargo",
+    "gender_rate": 4
+  },
+  {
+    "id": 220,
+    "name": "Swinub",
+    "gender_rate": 4
+  },
+  {
+    "id": 221,
+    "name": "Piloswine",
+    "gender_rate": 4
+  },
+  {
+    "id": 222,
+    "name": "Corsola",
+    "gender_rate": 6
+  },
+  {
+    "id": 223,
+    "name": "Remoraid",
+    "gender_rate": 4
+  },
+  {
+    "id": 224,
+    "name": "Octillery",
+    "gender_rate": 4
+  },
+  {
+    "id": 225,
+    "name": "Delibird",
+    "gender_rate": 4
+  },
+  {
+    "id": 226,
+    "name": "Mantine",
+    "gender_rate": 4
+  },
+  {
+    "id": 227,
+    "name": "Skarmory",
+    "gender_rate": 4
+  },
+  {
+    "id": 228,
+    "name": "Houndour",
+    "gender_rate": 4
+  },
+  {
+    "id": 229,
+    "name": "Houndoom",
+    "gender_rate": 4
+  },
+  {
+    "id": 230,
+    "name": "Kingdra",
+    "gender_rate": 4
+  },
+  {
+    "id": 231,
+    "name": "Phanpy",
+    "gender_rate": 4
+  },
+  {
+    "id": 232,
+    "name": "Donphan",
+    "gender_rate": 4
+  },
+  {
+    "id": 233,
+    "name": "Porygon2",
+    "gender_rate": -1
+  },
+  {
+    "id": 234,
+    "name": "Stantler",
+    "gender_rate": 4
+  },
+  {
+    "id": 235,
+    "name": "Smeargle",
+    "gender_rate": 4
+  },
+  {
+    "id": 236,
+    "name": "Tyrogue",
+    "gender_rate": 0
+  },
+  {
+    "id": 237,
+    "name": "Hitmontop",
+    "gender_rate": 0
+  },
+  {
+    "id": 238,
+    "name": "Smoochum",
+    "gender_rate": 8
+  },
+  {
+    "id": 239,
+    "name": "Elekid",
+    "gender_rate": 2
+  },
+  {
+    "id": 240,
+    "name": "Magby",
+    "gender_rate": 2
+  },
+  {
+    "id": 241,
+    "name": "Miltank",
+    "gender_rate": 8
+  },
+  {
+    "id": 242,
+    "name": "Blissey",
+    "gender_rate": 8
+  },
+  {
+    "id": 243,
+    "name": "Raikou",
+    "gender_rate": -1
+  },
+  {
+    "id": 244,
+    "name": "Entei",
+    "gender_rate": -1
+  },
+  {
+    "id": 245,
+    "name": "Suicune",
+    "gender_rate": -1
+  },
+  {
+    "id": 246,
+    "name": "Larvitar",
+    "gender_rate": 4
+  },
+  {
+    "id": 247,
+    "name": "Pupitar",
+    "gender_rate": 4
+  },
+  {
+    "id": 248,
+    "name": "Tyranitar",
+    "gender_rate": 4
+  },
+  {
+    "id": 249,
+    "name": "Lugia",
+    "gender_rate": -1
+  },
+  {
+    "id": 250,
+    "name": "Ho-Oh",
+    "gender_rate": -1
+  },
+  {
+    "id": 251,
+    "name": "Celebi",
+    "gender_rate": -1
+  },
+  {
+    "id": 252,
+    "name": "Treecko",
+    "gender_rate": 1
+  },
+  {
+    "id": 253,
+    "name": "Grovyle",
+    "gender_rate": 1
+  },
+  {
+    "id": 254,
+    "name": "Sceptile",
+    "gender_rate": 1
+  },
+  {
+    "id": 255,
+    "name": "Torchic",
+    "gender_rate": 1
+  },
+  {
+    "id": 256,
+    "name": "Combusken",
+    "gender_rate": 1
+  },
+  {
+    "id": 257,
+    "name": "Blaziken",
+    "gender_rate": 1
+  },
+  {
+    "id": 258,
+    "name": "Mudkip",
+    "gender_rate": 1
+  },
+  {
+    "id": 259,
+    "name": "Marshtomp",
+    "gender_rate": 1
+  },
+  {
+    "id": 260,
+    "name": "Swampert",
+    "gender_rate": 1
+  },
+  {
+    "id": 261,
+    "name": "Poochyena",
+    "gender_rate": 4
+  },
+  {
+    "id": 262,
+    "name": "Mightyena",
+    "gender_rate": 4
+  },
+  {
+    "id": 263,
+    "name": "Zigzagoon",
+    "gender_rate": 4
+  },
+  {
+    "id": 264,
+    "name": "Linoone",
+    "gender_rate": 4
+  },
+  {
+    "id": 265,
+    "name": "Wurmple",
+    "gender_rate": 4
+  },
+  {
+    "id": 266,
+    "name": "Silcoon",
+    "gender_rate": 4
+  },
+  {
+    "id": 267,
+    "name": "Beautifly",
+    "gender_rate": 4
+  },
+  {
+    "id": 268,
+    "name": "Cascoon",
+    "gender_rate": 4
+  },
+  {
+    "id": 269,
+    "name": "Dustox",
+    "gender_rate": 4
+  },
+  {
+    "id": 270,
+    "name": "Lotad",
+    "gender_rate": 4
+  },
+  {
+    "id": 271,
+    "name": "Lombre",
+    "gender_rate": 4
+  },
+  {
+    "id": 272,
+    "name": "Ludicolo",
+    "gender_rate": 4
+  },
+  {
+    "id": 273,
+    "name": "Seedot",
+    "gender_rate": 4
+  },
+  {
+    "id": 274,
+    "name": "Nuzleaf",
+    "gender_rate": 4
+  },
+  {
+    "id": 275,
+    "name": "Shiftry",
+    "gender_rate": 4
+  },
+  {
+    "id": 276,
+    "name": "Taillow",
+    "gender_rate": 4
+  },
+  {
+    "id": 277,
+    "name": "Swellow",
+    "gender_rate": 4
+  },
+  {
+    "id": 278,
+    "name": "Wingull",
+    "gender_rate": 4
+  },
+  {
+    "id": 279,
+    "name": "Pelipper",
+    "gender_rate": 4
+  },
+  {
+    "id": 280,
+    "name": "Ralts",
+    "gender_rate": 4
+  },
+  {
+    "id": 281,
+    "name": "Kirlia",
+    "gender_rate": 4
+  },
+  {
+    "id": 282,
+    "name": "Gardevoir",
+    "gender_rate": 4
+  },
+  {
+    "id": 283,
+    "name": "Surskit",
+    "gender_rate": 4
+  },
+  {
+    "id": 284,
+    "name": "Masquerain",
+    "gender_rate": 4
+  },
+  {
+    "id": 285,
+    "name": "Shroomish",
+    "gender_rate": 4
+  },
+  {
+    "id": 286,
+    "name": "Breloom",
+    "gender_rate": 4
+  },
+  {
+    "id": 287,
+    "name": "Slakoth",
+    "gender_rate": 4
+  },
+  {
+    "id": 288,
+    "name": "Vigoroth",
+    "gender_rate": 4
+  },
+  {
+    "id": 289,
+    "name": "Slaking",
+    "gender_rate": 4
+  },
+  {
+    "id": 290,
+    "name": "Nincada",
+    "gender_rate": 4
+  },
+  {
+    "id": 291,
+    "name": "Ninjask",
+    "gender_rate": 4
+  },
+  {
+    "id": 292,
+    "name": "Shedinja",
+    "gender_rate": -1
+  },
+  {
+    "id": 293,
+    "name": "Whismur",
+    "gender_rate": 4
+  },
+  {
+    "id": 294,
+    "name": "Loudred",
+    "gender_rate": 4
+  },
+  {
+    "id": 295,
+    "name": "Exploud",
+    "gender_rate": 4
+  },
+  {
+    "id": 296,
+    "name": "Makuhita",
+    "gender_rate": 2
+  },
+  {
+    "id": 297,
+    "name": "Hariyama",
+    "gender_rate": 2
+  },
+  {
+    "id": 298,
+    "name": "Azurill",
+    "gender_rate": 6
+  },
+  {
+    "id": 299,
+    "name": "Nosepass",
+    "gender_rate": 4
+  },
+  {
+    "id": 300,
+    "name": "Skitty",
+    "gender_rate": 6
+  },
+  {
+    "id": 301,
+    "name": "Delcatty",
+    "gender_rate": 6
+  },
+  {
+    "id": 302,
+    "name": "Sableye",
+    "gender_rate": 4
+  },
+  {
+    "id": 303,
+    "name": "Mawile",
+    "gender_rate": 4
+  },
+  {
+    "id": 304,
+    "name": "Aron",
+    "gender_rate": 4
+  },
+  {
+    "id": 305,
+    "name": "Lairon",
+    "gender_rate": 4
+  },
+  {
+    "id": 306,
+    "name": "Aggron",
+    "gender_rate": 4
+  },
+  {
+    "id": 307,
+    "name": "Meditite",
+    "gender_rate": 4
+  },
+  {
+    "id": 308,
+    "name": "Medicham",
+    "gender_rate": 4
+  },
+  {
+    "id": 309,
+    "name": "Electrike",
+    "gender_rate": 4
+  },
+  {
+    "id": 310,
+    "name": "Manectric",
+    "gender_rate": 4
+  },
+  {
+    "id": 311,
+    "name": "Plusle",
+    "gender_rate": 4
+  },
+  {
+    "id": 312,
+    "name": "Minun",
+    "gender_rate": 4
+  },
+  {
+    "id": 313,
+    "name": "Volbeat",
+    "gender_rate": 0
+  },
+  {
+    "id": 314,
+    "name": "Illumise",
+    "gender_rate": 8
+  },
+  {
+    "id": 315,
+    "name": "Roselia",
+    "gender_rate": 4
+  },
+  {
+    "id": 316,
+    "name": "Gulpin",
+    "gender_rate": 4
+  },
+  {
+    "id": 317,
+    "name": "Swalot",
+    "gender_rate": 4
+  },
+  {
+    "id": 318,
+    "name": "Carvanha",
+    "gender_rate": 4
+  },
+  {
+    "id": 319,
+    "name": "Sharpedo",
+    "gender_rate": 4
+  },
+  {
+    "id": 320,
+    "name": "Wailmer",
+    "gender_rate": 4
+  },
+  {
+    "id": 321,
+    "name": "Wailord",
+    "gender_rate": 4
+  },
+  {
+    "id": 322,
+    "name": "Numel",
+    "gender_rate": 4
+  },
+  {
+    "id": 323,
+    "name": "Camerupt",
+    "gender_rate": 4
+  },
+  {
+    "id": 324,
+    "name": "Torkoal",
+    "gender_rate": 4
+  },
+  {
+    "id": 325,
+    "name": "Spoink",
+    "gender_rate": 4
+  },
+  {
+    "id": 326,
+    "name": "Grumpig",
+    "gender_rate": 4
+  },
+  {
+    "id": 327,
+    "name": "Spinda",
+    "gender_rate": 4
+  },
+  {
+    "id": 328,
+    "name": "Trapinch",
+    "gender_rate": 4
+  },
+  {
+    "id": 329,
+    "name": "Vibrava",
+    "gender_rate": 4
+  },
+  {
+    "id": 330,
+    "name": "Flygon",
+    "gender_rate": 4
+  },
+  {
+    "id": 331,
+    "name": "Cacnea",
+    "gender_rate": 4
+  },
+  {
+    "id": 332,
+    "name": "Cacturne",
+    "gender_rate": 4
+  },
+  {
+    "id": 333,
+    "name": "Swablu",
+    "gender_rate": 4
+  },
+  {
+    "id": 334,
+    "name": "Altaria",
+    "gender_rate": 4
+  },
+  {
+    "id": 335,
+    "name": "Zangoose",
+    "gender_rate": 4
+  },
+  {
+    "id": 336,
+    "name": "Seviper",
+    "gender_rate": 4
+  },
+  {
+    "id": 337,
+    "name": "Lunatone",
+    "gender_rate": -1
+  },
+  {
+    "id": 338,
+    "name": "Solrock",
+    "gender_rate": -1
+  },
+  {
+    "id": 339,
+    "name": "Barboach",
+    "gender_rate": 4
+  },
+  {
+    "id": 340,
+    "name": "Whiscash",
+    "gender_rate": 4
+  },
+  {
+    "id": 341,
+    "name": "Corphish",
+    "gender_rate": 4
+  },
+  {
+    "id": 342,
+    "name": "Crawdaunt",
+    "gender_rate": 4
+  },
+  {
+    "id": 343,
+    "name": "Baltoy",
+    "gender_rate": -1
+  },
+  {
+    "id": 344,
+    "name": "Claydol",
+    "gender_rate": -1
+  },
+  {
+    "id": 345,
+    "name": "Lileep",
+    "gender_rate": 1
+  },
+  {
+    "id": 346,
+    "name": "Cradily",
+    "gender_rate": 1
+  },
+  {
+    "id": 347,
+    "name": "Anorith",
+    "gender_rate": 1
+  },
+  {
+    "id": 348,
+    "name": "Armaldo",
+    "gender_rate": 1
+  },
+  {
+    "id": 349,
+    "name": "Feebas",
+    "gender_rate": 4
+  },
+  {
+    "id": 350,
+    "name": "Milotic",
+    "gender_rate": 4
+  },
+  {
+    "id": 351,
+    "name": "Castform",
+    "gender_rate": 4
+  },
+  {
+    "id": 352,
+    "name": "Kecleon",
+    "gender_rate": 4
+  },
+  {
+    "id": 353,
+    "name": "Shuppet",
+    "gender_rate": 4
+  },
+  {
+    "id": 354,
+    "name": "Banette",
+    "gender_rate": 4
+  },
+  {
+    "id": 355,
+    "name": "Duskull",
+    "gender_rate": 4
+  },
+  {
+    "id": 356,
+    "name": "Dusclops",
+    "gender_rate": 4
+  },
+  {
+    "id": 357,
+    "name": "Tropius",
+    "gender_rate": 4
+  },
+  {
+    "id": 358,
+    "name": "Chimecho",
+    "gender_rate": 4
+  },
+  {
+    "id": 359,
+    "name": "Absol",
+    "gender_rate": 4
+  },
+  {
+    "id": 360,
+    "name": "Wynaut",
+    "gender_rate": 4
+  },
+  {
+    "id": 361,
+    "name": "Snorunt",
+    "gender_rate": 4
+  },
+  {
+    "id": 362,
+    "name": "Glalie",
+    "gender_rate": 4
+  },
+  {
+    "id": 363,
+    "name": "Spheal",
+    "gender_rate": 4
+  },
+  {
+    "id": 364,
+    "name": "Sealeo",
+    "gender_rate": 4
+  },
+  {
+    "id": 365,
+    "name": "Walrein",
+    "gender_rate": 4
+  },
+  {
+    "id": 366,
+    "name": "Clamperl",
+    "gender_rate": 4
+  },
+  {
+    "id": 367,
+    "name": "Huntail",
+    "gender_rate": 4
+  },
+  {
+    "id": 368,
+    "name": "Gorebyss",
+    "gender_rate": 4
+  },
+  {
+    "id": 369,
+    "name": "Relicanth",
+    "gender_rate": 1
+  },
+  {
+    "id": 370,
+    "name": "Luvdisc",
+    "gender_rate": 6
+  },
+  {
+    "id": 371,
+    "name": "Bagon",
+    "gender_rate": 4
+  },
+  {
+    "id": 372,
+    "name": "Shelgon",
+    "gender_rate": 4
+  },
+  {
+    "id": 373,
+    "name": "Salamence",
+    "gender_rate": 4
+  },
+  {
+    "id": 374,
+    "name": "Beldum",
+    "gender_rate": -1
+  },
+  {
+    "id": 375,
+    "name": "Metang",
+    "gender_rate": -1
+  },
+  {
+    "id": 376,
+    "name": "Metagross",
+    "gender_rate": -1
+  },
+  {
+    "id": 377,
+    "name": "Regirock",
+    "gender_rate": -1
+  },
+  {
+    "id": 378,
+    "name": "Regice",
+    "gender_rate": -1
+  },
+  {
+    "id": 379,
+    "name": "Registeel",
+    "gender_rate": -1
+  },
+  {
+    "id": 380,
+    "name": "Latias",
+    "gender_rate": 8
+  },
+  {
+    "id": 381,
+    "name": "Latios",
+    "gender_rate": 0
+  },
+  {
+    "id": 382,
+    "name": "Kyogre",
+    "gender_rate": -1
+  },
+  {
+    "id": 383,
+    "name": "Groudon",
+    "gender_rate": -1
+  },
+  {
+    "id": 384,
+    "name": "Rayquaza",
+    "gender_rate": -1
+  },
+  {
+    "id": 385,
+    "name": "Jirachi",
+    "gender_rate": -1
+  },
+  {
+    "id": 386,
+    "name": "Deoxys",
+    "gender_rate": -1
+  },
+  {
+    "id": 387,
+    "name": "Turtwig",
+    "gender_rate": 1
+  },
+  {
+    "id": 388,
+    "name": "Grotle",
+    "gender_rate": 1
+  },
+  {
+    "id": 389,
+    "name": "Torterra",
+    "gender_rate": 1
+  },
+  {
+    "id": 390,
+    "name": "Chimchar",
+    "gender_rate": 1
+  },
+  {
+    "id": 391,
+    "name": "Monferno",
+    "gender_rate": 1
+  },
+  {
+    "id": 392,
+    "name": "Infernape",
+    "gender_rate": 1
+  },
+  {
+    "id": 393,
+    "name": "Piplup",
+    "gender_rate": 1
+  },
+  {
+    "id": 394,
+    "name": "Prinplup",
+    "gender_rate": 1
+  },
+  {
+    "id": 395,
+    "name": "Empoleon",
+    "gender_rate": 1
+  },
+  {
+    "id": 396,
+    "name": "Starly",
+    "gender_rate": 4
+  },
+  {
+    "id": 397,
+    "name": "Staravia",
+    "gender_rate": 4
+  },
+  {
+    "id": 398,
+    "name": "Staraptor",
+    "gender_rate": 4
+  },
+  {
+    "id": 399,
+    "name": "Bidoof",
+    "gender_rate": 4
+  },
+  {
+    "id": 400,
+    "name": "Bibarel",
+    "gender_rate": 4
+  },
+  {
+    "id": 401,
+    "name": "Kricketot",
+    "gender_rate": 4
+  },
+  {
+    "id": 402,
+    "name": "Kricketune",
+    "gender_rate": 4
+  },
+  {
+    "id": 403,
+    "name": "Shinx",
+    "gender_rate": 4
+  },
+  {
+    "id": 404,
+    "name": "Luxio",
+    "gender_rate": 4
+  },
+  {
+    "id": 405,
+    "name": "Luxray",
+    "gender_rate": 4
+  },
+  {
+    "id": 406,
+    "name": "Budew",
+    "gender_rate": 4
+  },
+  {
+    "id": 407,
+    "name": "Roserade",
+    "gender_rate": 4
+  },
+  {
+    "id": 408,
+    "name": "Cranidos",
+    "gender_rate": 1
+  },
+  {
+    "id": 409,
+    "name": "Rampardos",
+    "gender_rate": 1
+  },
+  {
+    "id": 410,
+    "name": "Shieldon",
+    "gender_rate": 1
+  },
+  {
+    "id": 411,
+    "name": "Bastiodon",
+    "gender_rate": 1
+  },
+  {
+    "id": 412,
+    "name": "Burmy",
+    "gender_rate": 4
+  },
+  {
+    "id": 413,
+    "name": "Wormadam",
+    "gender_rate": 8
+  },
+  {
+    "id": 414,
+    "name": "Mothim",
+    "gender_rate": 0
+  },
+  {
+    "id": 415,
+    "name": "Combee",
+    "gender_rate": 1
+  },
+  {
+    "id": 416,
+    "name": "Vespiquen",
+    "gender_rate": 8
+  },
+  {
+    "id": 417,
+    "name": "Pachirisu",
+    "gender_rate": 4
+  },
+  {
+    "id": 418,
+    "name": "Buizel",
+    "gender_rate": 4
+  },
+  {
+    "id": 419,
+    "name": "Floatzel",
+    "gender_rate": 4
+  },
+  {
+    "id": 420,
+    "name": "Cherubi",
+    "gender_rate": 4
+  },
+  {
+    "id": 421,
+    "name": "Cherrim",
+    "gender_rate": 4
+  },
+  {
+    "id": 422,
+    "name": "Shellos",
+    "gender_rate": 4
+  },
+  {
+    "id": 423,
+    "name": "Gastrodon",
+    "gender_rate": 4
+  },
+  {
+    "id": 424,
+    "name": "Ambipom",
+    "gender_rate": 4
+  },
+  {
+    "id": 425,
+    "name": "Drifloon",
+    "gender_rate": 4
+  },
+  {
+    "id": 426,
+    "name": "Drifblim",
+    "gender_rate": 4
+  },
+  {
+    "id": 427,
+    "name": "Buneary",
+    "gender_rate": 4
+  },
+  {
+    "id": 428,
+    "name": "Lopunny",
+    "gender_rate": 4
+  },
+  {
+    "id": 429,
+    "name": "Mismagius",
+    "gender_rate": 4
+  },
+  {
+    "id": 430,
+    "name": "Honchkrow",
+    "gender_rate": 4
+  },
+  {
+    "id": 431,
+    "name": "Glameow",
+    "gender_rate": 6
+  },
+  {
+    "id": 432,
+    "name": "Purugly",
+    "gender_rate": 6
+  },
+  {
+    "id": 433,
+    "name": "Chingling",
+    "gender_rate": 4
+  },
+  {
+    "id": 434,
+    "name": "Stunky",
+    "gender_rate": 4
+  },
+  {
+    "id": 435,
+    "name": "Skuntank",
+    "gender_rate": 4
+  },
+  {
+    "id": 436,
+    "name": "Bronzor",
+    "gender_rate": -1
+  },
+  {
+    "id": 437,
+    "name": "Bronzong",
+    "gender_rate": -1
+  },
+  {
+    "id": 438,
+    "name": "Bonsly",
+    "gender_rate": 4
+  },
+  {
+    "id": 439,
+    "name": "Mime Jr.",
+    "gender_rate": 4
+  },
+  {
+    "id": 440,
+    "name": "Happiny",
+    "gender_rate": 8
+  },
+  {
+    "id": 441,
+    "name": "Chatot",
+    "gender_rate": 4
+  },
+  {
+    "id": 442,
+    "name": "Spiritomb",
+    "gender_rate": 4
+  },
+  {
+    "id": 443,
+    "name": "Gible",
+    "gender_rate": 4
+  },
+  {
+    "id": 444,
+    "name": "Gabite",
+    "gender_rate": 4
+  },
+  {
+    "id": 445,
+    "name": "Garchomp",
+    "gender_rate": 4
+  },
+  {
+    "id": 446,
+    "name": "Munchlax",
+    "gender_rate": 1
+  },
+  {
+    "id": 447,
+    "name": "Riolu",
+    "gender_rate": 1
+  },
+  {
+    "id": 448,
+    "name": "Lucario",
+    "gender_rate": 1
+  },
+  {
+    "id": 449,
+    "name": "Hippopotas",
+    "gender_rate": 4
+  },
+  {
+    "id": 450,
+    "name": "Hippowdon",
+    "gender_rate": 4
+  },
+  {
+    "id": 451,
+    "name": "Skorupi",
+    "gender_rate": 4
+  },
+  {
+    "id": 452,
+    "name": "Drapion",
+    "gender_rate": 4
+  },
+  {
+    "id": 453,
+    "name": "Croagunk",
+    "gender_rate": 4
+  },
+  {
+    "id": 454,
+    "name": "Toxicroak",
+    "gender_rate": 4
+  },
+  {
+    "id": 455,
+    "name": "Carnivine",
+    "gender_rate": 4
+  },
+  {
+    "id": 456,
+    "name": "Finneon",
+    "gender_rate": 4
+  },
+  {
+    "id": 457,
+    "name": "Lumineon",
+    "gender_rate": 4
+  },
+  {
+    "id": 458,
+    "name": "Mantyke",
+    "gender_rate": 4
+  },
+  {
+    "id": 459,
+    "name": "Snover",
+    "gender_rate": 4
+  },
+  {
+    "id": 460,
+    "name": "Abomasnow",
+    "gender_rate": 4
+  },
+  {
+    "id": 461,
+    "name": "Weavile",
+    "gender_rate": 4
+  },
+  {
+    "id": 462,
+    "name": "Magnezone",
+    "gender_rate": -1
+  },
+  {
+    "id": 463,
+    "name": "Lickilicky",
+    "gender_rate": 4
+  },
+  {
+    "id": 464,
+    "name": "Rhyperior",
+    "gender_rate": 4
+  },
+  {
+    "id": 465,
+    "name": "Tangrowth",
+    "gender_rate": 4
+  },
+  {
+    "id": 466,
+    "name": "Electivire",
+    "gender_rate": 2
+  },
+  {
+    "id": 467,
+    "name": "Magmortar",
+    "gender_rate": 2
+  },
+  {
+    "id": 468,
+    "name": "Togekiss",
+    "gender_rate": 1
+  },
+  {
+    "id": 469,
+    "name": "Yanmega",
+    "gender_rate": 4
+  },
+  {
+    "id": 470,
+    "name": "Leafeon",
+    "gender_rate": 1
+  },
+  {
+    "id": 471,
+    "name": "Glaceon",
+    "gender_rate": 1
+  },
+  {
+    "id": 472,
+    "name": "Gliscor",
+    "gender_rate": 4
+  },
+  {
+    "id": 473,
+    "name": "Mamoswine",
+    "gender_rate": 4
+  },
+  {
+    "id": 474,
+    "name": "Porygon-Z",
+    "gender_rate": -1
+  },
+  {
+    "id": 475,
+    "name": "Gallade",
+    "gender_rate": 0
+  },
+  {
+    "id": 476,
+    "name": "Probopass",
+    "gender_rate": 4
+  },
+  {
+    "id": 477,
+    "name": "Dusknoir",
+    "gender_rate": 4
+  },
+  {
+    "id": 478,
+    "name": "Froslass",
+    "gender_rate": 8
+  },
+  {
+    "id": 479,
+    "name": "Rotom",
+    "gender_rate": -1
+  },
+  {
+    "id": 480,
+    "name": "Uxie",
+    "gender_rate": -1
+  },
+  {
+    "id": 481,
+    "name": "Mesprit",
+    "gender_rate": -1
+  },
+  {
+    "id": 482,
+    "name": "Azelf",
+    "gender_rate": -1
+  },
+  {
+    "id": 483,
+    "name": "Dialga",
+    "gender_rate": -1
+  },
+  {
+    "id": 484,
+    "name": "Palkia",
+    "gender_rate": -1
+  },
+  {
+    "id": 485,
+    "name": "Heatran",
+    "gender_rate": 4
+  },
+  {
+    "id": 486,
+    "name": "Regigigas",
+    "gender_rate": -1
+  },
+  {
+    "id": 487,
+    "name": "Giratina",
+    "gender_rate": -1
+  },
+  {
+    "id": 488,
+    "name": "Cresselia",
+    "gender_rate": 8
+  },
+  {
+    "id": 489,
+    "name": "Phione",
+    "gender_rate": -1
+  },
+  {
+    "id": 490,
+    "name": "Manaphy",
+    "gender_rate": -1
+  },
+  {
+    "id": 491,
+    "name": "Darkrai",
+    "gender_rate": -1
+  },
+  {
+    "id": 492,
+    "name": "Shaymin",
+    "gender_rate": -1
+  },
+  {
+    "id": 493,
+    "name": "Arceus",
+    "gender_rate": -1
+  },
+  {
+    "id": 494,
+    "name": "Victini",
+    "gender_rate": -1
+  },
+  {
+    "id": 495,
+    "name": "Snivy",
+    "gender_rate": 1
+  },
+  {
+    "id": 496,
+    "name": "Servine",
+    "gender_rate": 1
+  },
+  {
+    "id": 497,
+    "name": "Serperior",
+    "gender_rate": 1
+  },
+  {
+    "id": 498,
+    "name": "Tepig",
+    "gender_rate": 1
+  },
+  {
+    "id": 499,
+    "name": "Pignite",
+    "gender_rate": 1
+  },
+  {
+    "id": 500,
+    "name": "Emboar",
+    "gender_rate": 1
+  },
+  {
+    "id": 501,
+    "name": "Oshawott",
+    "gender_rate": 1
+  },
+  {
+    "id": 502,
+    "name": "Dewott",
+    "gender_rate": 1
+  },
+  {
+    "id": 503,
+    "name": "Samurott",
+    "gender_rate": 1
+  },
+  {
+    "id": 504,
+    "name": "Patrat",
+    "gender_rate": 4
+  },
+  {
+    "id": 505,
+    "name": "Watchog",
+    "gender_rate": 4
+  },
+  {
+    "id": 506,
+    "name": "Lillipup",
+    "gender_rate": 4
+  },
+  {
+    "id": 507,
+    "name": "Herdier",
+    "gender_rate": 4
+  },
+  {
+    "id": 508,
+    "name": "Stoutland",
+    "gender_rate": 4
+  },
+  {
+    "id": 509,
+    "name": "Purrloin",
+    "gender_rate": 4
+  },
+  {
+    "id": 510,
+    "name": "Liepard",
+    "gender_rate": 4
+  },
+  {
+    "id": 511,
+    "name": "Pansage",
+    "gender_rate": 1
+  },
+  {
+    "id": 512,
+    "name": "Simisage",
+    "gender_rate": 1
+  },
+  {
+    "id": 513,
+    "name": "Pansear",
+    "gender_rate": 1
+  },
+  {
+    "id": 514,
+    "name": "Simisear",
+    "gender_rate": 1
+  },
+  {
+    "id": 515,
+    "name": "Panpour",
+    "gender_rate": 1
+  },
+  {
+    "id": 516,
+    "name": "Simipour",
+    "gender_rate": 1
+  },
+  {
+    "id": 517,
+    "name": "Munna",
+    "gender_rate": 4
+  },
+  {
+    "id": 518,
+    "name": "Musharna",
+    "gender_rate": 4
+  },
+  {
+    "id": 519,
+    "name": "Pidove",
+    "gender_rate": 4
+  },
+  {
+    "id": 520,
+    "name": "Tranquill",
+    "gender_rate": 4
+  },
+  {
+    "id": 521,
+    "name": "Unfezant",
+    "gender_rate": 4
+  },
+  {
+    "id": 522,
+    "name": "Blitzle",
+    "gender_rate": 4
+  },
+  {
+    "id": 523,
+    "name": "Zebstrika",
+    "gender_rate": 4
+  },
+  {
+    "id": 524,
+    "name": "Roggenrola",
+    "gender_rate": 4
+  },
+  {
+    "id": 525,
+    "name": "Boldore",
+    "gender_rate": 4
+  },
+  {
+    "id": 526,
+    "name": "Gigalith",
+    "gender_rate": 4
+  },
+  {
+    "id": 527,
+    "name": "Woobat",
+    "gender_rate": 4
+  },
+  {
+    "id": 528,
+    "name": "Swoobat",
+    "gender_rate": 4
+  },
+  {
+    "id": 529,
+    "name": "Drilbur",
+    "gender_rate": 4
+  },
+  {
+    "id": 530,
+    "name": "Excadrill",
+    "gender_rate": 4
+  },
+  {
+    "id": 531,
+    "name": "Audino",
+    "gender_rate": 4
+  },
+  {
+    "id": 532,
+    "name": "Timburr",
+    "gender_rate": 2
+  },
+  {
+    "id": 533,
+    "name": "Gurdurr",
+    "gender_rate": 2
+  },
+  {
+    "id": 534,
+    "name": "Conkeldurr",
+    "gender_rate": 2
+  },
+  {
+    "id": 535,
+    "name": "Tympole",
+    "gender_rate": 4
+  },
+  {
+    "id": 536,
+    "name": "Palpitoad",
+    "gender_rate": 4
+  },
+  {
+    "id": 537,
+    "name": "Seismitoad",
+    "gender_rate": 4
+  },
+  {
+    "id": 538,
+    "name": "Throh",
+    "gender_rate": 0
+  },
+  {
+    "id": 539,
+    "name": "Sawk",
+    "gender_rate": 0
+  },
+  {
+    "id": 540,
+    "name": "Sewaddle",
+    "gender_rate": 4
+  },
+  {
+    "id": 541,
+    "name": "Swadloon",
+    "gender_rate": 4
+  },
+  {
+    "id": 542,
+    "name": "Leavanny",
+    "gender_rate": 4
+  },
+  {
+    "id": 543,
+    "name": "Venipede",
+    "gender_rate": 4
+  },
+  {
+    "id": 544,
+    "name": "Whirlipede",
+    "gender_rate": 4
+  },
+  {
+    "id": 545,
+    "name": "Scolipede",
+    "gender_rate": 4
+  },
+  {
+    "id": 546,
+    "name": "Cottonee",
+    "gender_rate": 4
+  },
+  {
+    "id": 547,
+    "name": "Whimsicott",
+    "gender_rate": 4
+  },
+  {
+    "id": 548,
+    "name": "Petilil",
+    "gender_rate": 8
+  },
+  {
+    "id": 549,
+    "name": "Lilligant",
+    "gender_rate": 8
+  },
+  {
+    "id": 550,
+    "name": "Basculin",
+    "gender_rate": 4
+  },
+  {
+    "id": 551,
+    "name": "Sandile",
+    "gender_rate": 4
+  },
+  {
+    "id": 552,
+    "name": "Krokorok",
+    "gender_rate": 4
+  },
+  {
+    "id": 553,
+    "name": "Krookodile",
+    "gender_rate": 4
+  },
+  {
+    "id": 554,
+    "name": "Darumaka",
+    "gender_rate": 4
+  },
+  {
+    "id": 555,
+    "name": "Darmanitan",
+    "gender_rate": 4
+  },
+  {
+    "id": 556,
+    "name": "Maractus",
+    "gender_rate": 4
+  },
+  {
+    "id": 557,
+    "name": "Dwebble",
+    "gender_rate": 4
+  },
+  {
+    "id": 558,
+    "name": "Crustle",
+    "gender_rate": 4
+  },
+  {
+    "id": 559,
+    "name": "Scraggy",
+    "gender_rate": 4
+  },
+  {
+    "id": 560,
+    "name": "Scrafty",
+    "gender_rate": 4
+  },
+  {
+    "id": 561,
+    "name": "Sigilyph",
+    "gender_rate": 4
+  },
+  {
+    "id": 562,
+    "name": "Yamask",
+    "gender_rate": 4
+  },
+  {
+    "id": 563,
+    "name": "Cofagrigus",
+    "gender_rate": 4
+  },
+  {
+    "id": 564,
+    "name": "Tirtouga",
+    "gender_rate": 1
+  },
+  {
+    "id": 565,
+    "name": "Carracosta",
+    "gender_rate": 1
+  },
+  {
+    "id": 566,
+    "name": "Archen",
+    "gender_rate": 1
+  },
+  {
+    "id": 567,
+    "name": "Archeops",
+    "gender_rate": 1
+  },
+  {
+    "id": 568,
+    "name": "Trubbish",
+    "gender_rate": 4
+  },
+  {
+    "id": 569,
+    "name": "Garbodor",
+    "gender_rate": 4
+  },
+  {
+    "id": 570,
+    "name": "Zorua",
+    "gender_rate": 1
+  },
+  {
+    "id": 571,
+    "name": "Zoroark",
+    "gender_rate": 1
+  },
+  {
+    "id": 572,
+    "name": "Minccino",
+    "gender_rate": 6
+  },
+  {
+    "id": 573,
+    "name": "Cinccino",
+    "gender_rate": 6
+  },
+  {
+    "id": 574,
+    "name": "Gothita",
+    "gender_rate": 6
+  },
+  {
+    "id": 575,
+    "name": "Gothorita",
+    "gender_rate": 6
+  },
+  {
+    "id": 576,
+    "name": "Gothitelle",
+    "gender_rate": 6
+  },
+  {
+    "id": 577,
+    "name": "Solosis",
+    "gender_rate": 4
+  },
+  {
+    "id": 578,
+    "name": "Duosion",
+    "gender_rate": 4
+  },
+  {
+    "id": 579,
+    "name": "Reuniclus",
+    "gender_rate": 4
+  },
+  {
+    "id": 580,
+    "name": "Ducklett",
+    "gender_rate": 4
+  },
+  {
+    "id": 581,
+    "name": "Swanna",
+    "gender_rate": 4
+  },
+  {
+    "id": 582,
+    "name": "Vanillite",
+    "gender_rate": 4
+  },
+  {
+    "id": 583,
+    "name": "Vanillish",
+    "gender_rate": 4
+  },
+  {
+    "id": 584,
+    "name": "Vanilluxe",
+    "gender_rate": 4
+  },
+  {
+    "id": 585,
+    "name": "Deerling",
+    "gender_rate": 4
+  },
+  {
+    "id": 586,
+    "name": "Sawsbuck",
+    "gender_rate": 4
+  },
+  {
+    "id": 587,
+    "name": "Emolga",
+    "gender_rate": 4
+  },
+  {
+    "id": 588,
+    "name": "Karrablast",
+    "gender_rate": 4
+  },
+  {
+    "id": 589,
+    "name": "Escavalier",
+    "gender_rate": 4
+  },
+  {
+    "id": 590,
+    "name": "Foongus",
+    "gender_rate": 4
+  },
+  {
+    "id": 591,
+    "name": "Amoonguss",
+    "gender_rate": 4
+  },
+  {
+    "id": 592,
+    "name": "Frillish",
+    "gender_rate": 4
+  },
+  {
+    "id": 593,
+    "name": "Jellicent",
+    "gender_rate": 4
+  },
+  {
+    "id": 594,
+    "name": "Alomomola",
+    "gender_rate": 4
+  },
+  {
+    "id": 595,
+    "name": "Joltik",
+    "gender_rate": 4
+  },
+  {
+    "id": 596,
+    "name": "Galvantula",
+    "gender_rate": 4
+  },
+  {
+    "id": 597,
+    "name": "Ferroseed",
+    "gender_rate": 4
+  },
+  {
+    "id": 598,
+    "name": "Ferrothorn",
+    "gender_rate": 4
+  },
+  {
+    "id": 599,
+    "name": "Klink",
+    "gender_rate": -1
+  },
+  {
+    "id": 600,
+    "name": "Klang",
+    "gender_rate": -1
+  },
+  {
+    "id": 601,
+    "name": "Klinklang",
+    "gender_rate": -1
+  },
+  {
+    "id": 602,
+    "name": "Tynamo",
+    "gender_rate": 4
+  },
+  {
+    "id": 603,
+    "name": "Eelektrik",
+    "gender_rate": 4
+  },
+  {
+    "id": 604,
+    "name": "Eelektross",
+    "gender_rate": 4
+  },
+  {
+    "id": 605,
+    "name": "Elgyem",
+    "gender_rate": 4
+  },
+  {
+    "id": 606,
+    "name": "Beheeyem",
+    "gender_rate": 4
+  },
+  {
+    "id": 607,
+    "name": "Litwick",
+    "gender_rate": 4
+  },
+  {
+    "id": 608,
+    "name": "Lampent",
+    "gender_rate": 4
+  },
+  {
+    "id": 609,
+    "name": "Chandelure",
+    "gender_rate": 4
+  },
+  {
+    "id": 610,
+    "name": "Axew",
+    "gender_rate": 4
+  },
+  {
+    "id": 611,
+    "name": "Fraxure",
+    "gender_rate": 4
+  },
+  {
+    "id": 612,
+    "name": "Haxorus",
+    "gender_rate": 4
+  },
+  {
+    "id": 613,
+    "name": "Cubchoo",
+    "gender_rate": 4
+  },
+  {
+    "id": 614,
+    "name": "Beartic",
+    "gender_rate": 4
+  },
+  {
+    "id": 615,
+    "name": "Cryogonal",
+    "gender_rate": -1
+  },
+  {
+    "id": 616,
+    "name": "Shelmet",
+    "gender_rate": 4
+  },
+  {
+    "id": 617,
+    "name": "Accelgor",
+    "gender_rate": 4
+  },
+  {
+    "id": 618,
+    "name": "Stunfisk",
+    "gender_rate": 4
+  },
+  {
+    "id": 619,
+    "name": "Mienfoo",
+    "gender_rate": 4
+  },
+  {
+    "id": 620,
+    "name": "Mienshao",
+    "gender_rate": 4
+  },
+  {
+    "id": 621,
+    "name": "Druddigon",
+    "gender_rate": 4
+  },
+  {
+    "id": 622,
+    "name": "Golett",
+    "gender_rate": -1
+  },
+  {
+    "id": 623,
+    "name": "Golurk",
+    "gender_rate": -1
+  },
+  {
+    "id": 624,
+    "name": "Pawniard",
+    "gender_rate": 4
+  },
+  {
+    "id": 625,
+    "name": "Bisharp",
+    "gender_rate": 4
+  },
+  {
+    "id": 626,
+    "name": "Bouffalant",
+    "gender_rate": 4
+  },
+  {
+    "id": 627,
+    "name": "Rufflet",
+    "gender_rate": 0
+  },
+  {
+    "id": 628,
+    "name": "Braviary",
+    "gender_rate": 0
+  },
+  {
+    "id": 629,
+    "name": "Vullaby",
+    "gender_rate": 8
+  },
+  {
+    "id": 630,
+    "name": "Mandibuzz",
+    "gender_rate": 8
+  },
+  {
+    "id": 631,
+    "name": "Heatmor",
+    "gender_rate": 4
+  },
+  {
+    "id": 632,
+    "name": "Durant",
+    "gender_rate": 4
+  },
+  {
+    "id": 633,
+    "name": "Deino",
+    "gender_rate": 4
+  },
+  {
+    "id": 634,
+    "name": "Zweilous",
+    "gender_rate": 4
+  },
+  {
+    "id": 635,
+    "name": "Hydreigon",
+    "gender_rate": 4
+  },
+  {
+    "id": 636,
+    "name": "Larvesta",
+    "gender_rate": 4
+  },
+  {
+    "id": 637,
+    "name": "Volcarona",
+    "gender_rate": 4
+  },
+  {
+    "id": 638,
+    "name": "Cobalion",
+    "gender_rate": -1
+  },
+  {
+    "id": 639,
+    "name": "Terrakion",
+    "gender_rate": -1
+  },
+  {
+    "id": 640,
+    "name": "Virizion",
+    "gender_rate": -1
+  },
+  {
+    "id": 641,
+    "name": "Tornadus",
+    "gender_rate": 0
+  },
+  {
+    "id": 642,
+    "name": "Thundurus",
+    "gender_rate": 0
+  },
+  {
+    "id": 643,
+    "name": "Reshiram",
+    "gender_rate": -1
+  },
+  {
+    "id": 644,
+    "name": "Zekrom",
+    "gender_rate": -1
+  },
+  {
+    "id": 645,
+    "name": "Landorus",
+    "gender_rate": 0
+  },
+  {
+    "id": 646,
+    "name": "Kyurem",
+    "gender_rate": -1
+  },
+  {
+    "id": 647,
+    "name": "Keldeo",
+    "gender_rate": -1
+  },
+  {
+    "id": 648,
+    "name": "Meloetta",
+    "gender_rate": -1
+  },
+  {
+    "id": 649,
+    "name": "Genesect",
+    "gender_rate": -1
+  },
+  {
+    "id": 650,
+    "name": "Chespin",
+    "gender_rate": 1
+  },
+  {
+    "id": 651,
+    "name": "Quilladin",
+    "gender_rate": 1
+  },
+  {
+    "id": 652,
+    "name": "Chesnaught",
+    "gender_rate": 1
+  },
+  {
+    "id": 653,
+    "name": "Fennekin",
+    "gender_rate": 1
+  },
+  {
+    "id": 654,
+    "name": "Braixen",
+    "gender_rate": 1
+  },
+  {
+    "id": 655,
+    "name": "Delphox",
+    "gender_rate": 1
+  },
+  {
+    "id": 656,
+    "name": "Froakie",
+    "gender_rate": 1
+  },
+  {
+    "id": 657,
+    "name": "Frogadier",
+    "gender_rate": 1
+  },
+  {
+    "id": 658,
+    "name": "Greninja",
+    "gender_rate": 1
+  },
+  {
+    "id": 659,
+    "name": "Bunnelby",
+    "gender_rate": 4
+  },
+  {
+    "id": 660,
+    "name": "Diggersby",
+    "gender_rate": 4
+  },
+  {
+    "id": 661,
+    "name": "Fletchling",
+    "gender_rate": 4
+  },
+  {
+    "id": 662,
+    "name": "Fletchinder",
+    "gender_rate": 4
+  },
+  {
+    "id": 663,
+    "name": "Talonflame",
+    "gender_rate": 4
+  },
+  {
+    "id": 664,
+    "name": "Scatterbug",
+    "gender_rate": 4
+  },
+  {
+    "id": 665,
+    "name": "Spewpa",
+    "gender_rate": 4
+  },
+  {
+    "id": 666,
+    "name": "Vivillon",
+    "gender_rate": 4
+  },
+  {
+    "id": 667,
+    "name": "Litleo",
+    "gender_rate": 7
+  },
+  {
+    "id": 668,
+    "name": "Pyroar",
+    "gender_rate": 7
+  },
+  {
+    "id": 669,
+    "name": "Flabébé",
+    "gender_rate": 8
+  },
+  {
+    "id": 670,
+    "name": "Floette",
+    "gender_rate": 8
+  },
+  {
+    "id": 671,
+    "name": "Florges",
+    "gender_rate": 8
+  },
+  {
+    "id": 672,
+    "name": "Skiddo",
+    "gender_rate": 4
+  },
+  {
+    "id": 673,
+    "name": "Gogoat",
+    "gender_rate": 4
+  },
+  {
+    "id": 674,
+    "name": "Pancham",
+    "gender_rate": 4
+  },
+  {
+    "id": 675,
+    "name": "Pangoro",
+    "gender_rate": 4
+  },
+  {
+    "id": 676,
+    "name": "Furfrou",
+    "gender_rate": 4
+  },
+  {
+    "id": 677,
+    "name": "Espurr",
+    "gender_rate": 4
+  },
+  {
+    "id": 678,
+    "name": "Meowstic",
+    "gender_rate": 4
+  },
+  {
+    "id": 679,
+    "name": "Honedge",
+    "gender_rate": 4
+  },
+  {
+    "id": 680,
+    "name": "Doublade",
+    "gender_rate": 4
+  },
+  {
+    "id": 681,
+    "name": "Aegislash",
+    "gender_rate": 4
+  },
+  {
+    "id": 682,
+    "name": "Spritzee",
+    "gender_rate": 4
+  },
+  {
+    "id": 683,
+    "name": "Aromatisse",
+    "gender_rate": 4
+  },
+  {
+    "id": 684,
+    "name": "Swirlix",
+    "gender_rate": 4
+  },
+  {
+    "id": 685,
+    "name": "Slurpuff",
+    "gender_rate": 4
+  },
+  {
+    "id": 686,
+    "name": "Inkay",
+    "gender_rate": 4
+  },
+  {
+    "id": 687,
+    "name": "Malamar",
+    "gender_rate": 4
+  },
+  {
+    "id": 688,
+    "name": "Binacle",
+    "gender_rate": 4
+  },
+  {
+    "id": 689,
+    "name": "Barbaracle",
+    "gender_rate": 4
+  },
+  {
+    "id": 690,
+    "name": "Skrelp",
+    "gender_rate": 4
+  },
+  {
+    "id": 691,
+    "name": "Dragalge",
+    "gender_rate": 4
+  },
+  {
+    "id": 692,
+    "name": "Clauncher",
+    "gender_rate": 4
+  },
+  {
+    "id": 693,
+    "name": "Clawitzer",
+    "gender_rate": 4
+  },
+  {
+    "id": 694,
+    "name": "Helioptile",
+    "gender_rate": 4
+  },
+  {
+    "id": 695,
+    "name": "Heliolisk",
+    "gender_rate": 4
+  },
+  {
+    "id": 696,
+    "name": "Tyrunt",
+    "gender_rate": 1
+  },
+  {
+    "id": 697,
+    "name": "Tyrantrum",
+    "gender_rate": 1
+  },
+  {
+    "id": 698,
+    "name": "Amaura",
+    "gender_rate": 1
+  },
+  {
+    "id": 699,
+    "name": "Aurorus",
+    "gender_rate": 1
+  },
+  {
+    "id": 700,
+    "name": "Sylveon",
+    "gender_rate": 1
+  },
+  {
+    "id": 701,
+    "name": "Hawlucha",
+    "gender_rate": 4
+  },
+  {
+    "id": 702,
+    "name": "Dedenne",
+    "gender_rate": 4
+  },
+  {
+    "id": 703,
+    "name": "Carbink",
+    "gender_rate": -1
+  },
+  {
+    "id": 704,
+    "name": "Goomy",
+    "gender_rate": 4
+  },
+  {
+    "id": 705,
+    "name": "Sliggoo",
+    "gender_rate": 4
+  },
+  {
+    "id": 706,
+    "name": "Goodra",
+    "gender_rate": 4
+  },
+  {
+    "id": 707,
+    "name": "Klefki",
+    "gender_rate": 4
+  },
+  {
+    "id": 708,
+    "name": "Phantump",
+    "gender_rate": 4
+  },
+  {
+    "id": 709,
+    "name": "Trevenant",
+    "gender_rate": 4
+  },
+  {
+    "id": 710,
+    "name": "Pumpkaboo",
+    "gender_rate": 4
+  },
+  {
+    "id": 711,
+    "name": "Gourgeist",
+    "gender_rate": 4
+  },
+  {
+    "id": 712,
+    "name": "Bergmite",
+    "gender_rate": 4
+  },
+  {
+    "id": 713,
+    "name": "Avalugg",
+    "gender_rate": 4
+  },
+  {
+    "id": 714,
+    "name": "Noibat",
+    "gender_rate": 4
+  },
+  {
+    "id": 715,
+    "name": "Noivern",
+    "gender_rate": 4
+  },
+  {
+    "id": 716,
+    "name": "Xerneas",
+    "gender_rate": -1
+  },
+  {
+    "id": 717,
+    "name": "Yveltal",
+    "gender_rate": -1
+  },
+  {
+    "id": 718,
+    "name": "Zygarde",
+    "gender_rate": -1
+  },
+  {
+    "id": 719,
+    "name": "Diancie",
+    "gender_rate": -1
+  },
+  {
+    "id": 720,
+    "name": "Hoopa",
+    "gender_rate": -1
+  },
+  {
+    "id": 721,
+    "name": "Volcanion",
+    "gender_rate": -1
+  },
+  {
+    "id": 722,
+    "name": "Rowlet",
+    "gender_rate": 1
+  },
+  {
+    "id": 723,
+    "name": "Dartrix",
+    "gender_rate": 1
+  },
+  {
+    "id": 724,
+    "name": "Decidueye",
+    "gender_rate": 1
+  },
+  {
+    "id": 725,
+    "name": "Litten",
+    "gender_rate": 1
+  },
+  {
+    "id": 726,
+    "name": "Torracat",
+    "gender_rate": 1
+  },
+  {
+    "id": 727,
+    "name": "Incineroar",
+    "gender_rate": 1
+  },
+  {
+    "id": 728,
+    "name": "Popplio",
+    "gender_rate": 1
+  },
+  {
+    "id": 729,
+    "name": "Brionne",
+    "gender_rate": 1
+  },
+  {
+    "id": 730,
+    "name": "Primarina",
+    "gender_rate": 1
+  },
+  {
+    "id": 731,
+    "name": "Pikipek",
+    "gender_rate": 4
+  },
+  {
+    "id": 732,
+    "name": "Trumbeak",
+    "gender_rate": 4
+  },
+  {
+    "id": 733,
+    "name": "Toucannon",
+    "gender_rate": 4
+  },
+  {
+    "id": 734,
+    "name": "Yungoos",
+    "gender_rate": 4
+  },
+  {
+    "id": 735,
+    "name": "Gumshoos",
+    "gender_rate": 4
+  },
+  {
+    "id": 736,
+    "name": "Grubbin",
+    "gender_rate": 4
+  },
+  {
+    "id": 737,
+    "name": "Charjabug",
+    "gender_rate": 4
+  },
+  {
+    "id": 738,
+    "name": "Vikavolt",
+    "gender_rate": 4
+  },
+  {
+    "id": 739,
+    "name": "Crabrawler",
+    "gender_rate": 4
+  },
+  {
+    "id": 740,
+    "name": "Crabominable",
+    "gender_rate": 4
+  },
+  {
+    "id": 741,
+    "name": "Oricorio",
+    "gender_rate": 6
+  },
+  {
+    "id": 742,
+    "name": "Cutiefly",
+    "gender_rate": 4
+  },
+  {
+    "id": 743,
+    "name": "Ribombee",
+    "gender_rate": 4
+  },
+  {
+    "id": 744,
+    "name": "Rockruff",
+    "gender_rate": 4
+  },
+  {
+    "id": 745,
+    "name": "Lycanroc",
+    "gender_rate": 4
+  },
+  {
+    "id": 746,
+    "name": "Wishiwashi",
+    "gender_rate": 4
+  },
+  {
+    "id": 747,
+    "name": "Mareanie",
+    "gender_rate": 4
+  },
+  {
+    "id": 748,
+    "name": "Toxapex",
+    "gender_rate": 4
+  },
+  {
+    "id": 749,
+    "name": "Mudbray",
+    "gender_rate": 4
+  },
+  {
+    "id": 750,
+    "name": "Mudsdale",
+    "gender_rate": 4
+  },
+  {
+    "id": 751,
+    "name": "Dewpider",
+    "gender_rate": 4
+  },
+  {
+    "id": 752,
+    "name": "Araquanid",
+    "gender_rate": 4
+  },
+  {
+    "id": 753,
+    "name": "Fomantis",
+    "gender_rate": 4
+  },
+  {
+    "id": 754,
+    "name": "Lurantis",
+    "gender_rate": 4
+  },
+  {
+    "id": 755,
+    "name": "Morelull",
+    "gender_rate": 4
+  },
+  {
+    "id": 756,
+    "name": "Shiinotic",
+    "gender_rate": 4
+  },
+  {
+    "id": 757,
+    "name": "Salandit",
+    "gender_rate": 1
+  },
+  {
+    "id": 758,
+    "name": "Salazzle",
+    "gender_rate": 8
+  },
+  {
+    "id": 759,
+    "name": "Stufful",
+    "gender_rate": 4
+  },
+  {
+    "id": 760,
+    "name": "Bewear",
+    "gender_rate": 4
+  },
+  {
+    "id": 761,
+    "name": "Bounsweet",
+    "gender_rate": 8
+  },
+  {
+    "id": 762,
+    "name": "Steenee",
+    "gender_rate": 8
+  },
+  {
+    "id": 763,
+    "name": "Tsareena",
+    "gender_rate": 8
+  },
+  {
+    "id": 764,
+    "name": "Comfey",
+    "gender_rate": 6
+  },
+  {
+    "id": 765,
+    "name": "Oranguru",
+    "gender_rate": 4
+  },
+  {
+    "id": 766,
+    "name": "Passimian",
+    "gender_rate": 4
+  },
+  {
+    "id": 767,
+    "name": "Wimpod",
+    "gender_rate": 4
+  },
+  {
+    "id": 768,
+    "name": "Golisopod",
+    "gender_rate": 4
+  },
+  {
+    "id": 769,
+    "name": "Sandygast",
+    "gender_rate": 4
+  },
+  {
+    "id": 770,
+    "name": "Palossand",
+    "gender_rate": 4
+  },
+  {
+    "id": 771,
+    "name": "Pyukumuku",
+    "gender_rate": 4
+  },
+  {
+    "id": 772,
+    "name": "Type: Null",
+    "gender_rate": -1
+  },
+  {
+    "id": 773,
+    "name": "Silvally",
+    "gender_rate": -1
+  },
+  {
+    "id": 774,
+    "name": "Minior",
+    "gender_rate": -1
+  },
+  {
+    "id": 775,
+    "name": "Komala",
+    "gender_rate": 4
+  },
+  {
+    "id": 776,
+    "name": "Turtonator",
+    "gender_rate": 4
+  },
+  {
+    "id": 777,
+    "name": "Togedemaru",
+    "gender_rate": 4
+  },
+  {
+    "id": 778,
+    "name": "Mimikyu",
+    "gender_rate": 4
+  },
+  {
+    "id": 779,
+    "name": "Bruxish",
+    "gender_rate": 4
+  },
+  {
+    "id": 780,
+    "name": "Drampa",
+    "gender_rate": 4
+  },
+  {
+    "id": 781,
+    "name": "Dhelmise",
+    "gender_rate": -1
+  },
+  {
+    "id": 782,
+    "name": "Jangmo-o",
+    "gender_rate": 4
+  },
+  {
+    "id": 783,
+    "name": "Hakamo-o",
+    "gender_rate": 4
+  },
+  {
+    "id": 784,
+    "name": "Kommo-o",
+    "gender_rate": 4
+  },
+  {
+    "id": 785,
+    "name": "Tapu Koko",
+    "gender_rate": -1
+  },
+  {
+    "id": 786,
+    "name": "Tapu Lele",
+    "gender_rate": -1
+  },
+  {
+    "id": 787,
+    "name": "Tapu Bulu",
+    "gender_rate": -1
+  },
+  {
+    "id": 788,
+    "name": "Tapu Fini",
+    "gender_rate": -1
+  },
+  {
+    "id": 789,
+    "name": "Cosmog",
+    "gender_rate": -1
+  },
+  {
+    "id": 790,
+    "name": "Cosmoem",
+    "gender_rate": -1
+  },
+  {
+    "id": 791,
+    "name": "Solgaleo",
+    "gender_rate": -1
+  },
+  {
+    "id": 792,
+    "name": "Lunala",
+    "gender_rate": -1
+  },
+  {
+    "id": 793,
+    "name": "Nihilego",
+    "gender_rate": -1
+  },
+  {
+    "id": 794,
+    "name": "Buzzwole",
+    "gender_rate": -1
+  },
+  {
+    "id": 795,
+    "name": "Pheromosa",
+    "gender_rate": -1
+  },
+  {
+    "id": 796,
+    "name": "Xurkitree",
+    "gender_rate": -1
+  },
+  {
+    "id": 797,
+    "name": "Celesteela",
+    "gender_rate": -1
+  },
+  {
+    "id": 798,
+    "name": "Kartana",
+    "gender_rate": -1
+  },
+  {
+    "id": 799,
+    "name": "Guzzlord",
+    "gender_rate": -1
+  },
+  {
+    "id": 800,
+    "name": "Necrozma",
+    "gender_rate": -1
+  },
+  {
+    "id": 801,
+    "name": "Magearna",
+    "gender_rate": -1
+  },
+  {
+    "id": 802,
+    "name": "Marshadow",
+    "gender_rate": -1
+  },
+  {
+    "id": 803,
+    "name": "Poipole",
+    "gender_rate": -1
+  },
+  {
+    "id": 804,
+    "name": "Naganadel",
+    "gender_rate": -1
+  },
+  {
+    "id": 805,
+    "name": "Stakataka",
+    "gender_rate": -1
+  },
+  {
+    "id": 806,
+    "name": "Blacephalon",
+    "gender_rate": -1
+  },
+  {
+    "id": 807,
+    "name": "Zeraora",
+    "gender_rate": -1
+  },
+  {
+    "id": 808,
+    "name": "Meltan",
+    "gender_rate": -1
+  },
+  {
+    "id": 809,
+    "name": "Melmetal",
+    "gender_rate": -1
+  },
+  {
+    "id": 810,
+    "name": "Grookey",
+    "gender_rate": 1
+  },
+  {
+    "id": 811,
+    "name": "Thwackey",
+    "gender_rate": 1
+  },
+  {
+    "id": 812,
+    "name": "Rillaboom",
+    "gender_rate": 1
+  },
+  {
+    "id": 813,
+    "name": "Scorbunny",
+    "gender_rate": 1
+  },
+  {
+    "id": 814,
+    "name": "Raboot",
+    "gender_rate": 1
+  },
+  {
+    "id": 815,
+    "name": "Cinderace",
+    "gender_rate": 1
+  },
+  {
+    "id": 816,
+    "name": "Sobble",
+    "gender_rate": 1
+  },
+  {
+    "id": 817,
+    "name": "Drizzile",
+    "gender_rate": 1
+  },
+  {
+    "id": 818,
+    "name": "Inteleon",
+    "gender_rate": 1
+  },
+  {
+    "id": 819,
+    "name": "Skwovet",
+    "gender_rate": 4
+  },
+  {
+    "id": 820,
+    "name": "Greedent",
+    "gender_rate": 4
+  },
+  {
+    "id": 821,
+    "name": "Rookidee",
+    "gender_rate": 4
+  },
+  {
+    "id": 822,
+    "name": "Corvisquire",
+    "gender_rate": 4
+  },
+  {
+    "id": 823,
+    "name": "Corviknight",
+    "gender_rate": 4
+  },
+  {
+    "id": 824,
+    "name": "Blipbug",
+    "gender_rate": 4
+  },
+  {
+    "id": 825,
+    "name": "Dottler",
+    "gender_rate": 4
+  },
+  {
+    "id": 826,
+    "name": "Orbeetle",
+    "gender_rate": 4
+  },
+  {
+    "id": 827,
+    "name": "Nickit",
+    "gender_rate": 4
+  },
+  {
+    "id": 828,
+    "name": "Thievul",
+    "gender_rate": 4
+  },
+  {
+    "id": 829,
+    "name": "Gossifleur",
+    "gender_rate": 4
+  },
+  {
+    "id": 830,
+    "name": "Eldegoss",
+    "gender_rate": 4
+  },
+  {
+    "id": 831,
+    "name": "Wooloo",
+    "gender_rate": 4
+  },
+  {
+    "id": 832,
+    "name": "Dubwool",
+    "gender_rate": 4
+  },
+  {
+    "id": 833,
+    "name": "Chewtle",
+    "gender_rate": 4
+  },
+  {
+    "id": 834,
+    "name": "Drednaw",
+    "gender_rate": 4
+  },
+  {
+    "id": 835,
+    "name": "Yamper",
+    "gender_rate": 4
+  },
+  {
+    "id": 836,
+    "name": "Boltund",
+    "gender_rate": 4
+  },
+  {
+    "id": 837,
+    "name": "Rolycoly",
+    "gender_rate": 4
+  },
+  {
+    "id": 838,
+    "name": "Carkol",
+    "gender_rate": 4
+  },
+  {
+    "id": 839,
+    "name": "Coalossal",
+    "gender_rate": 4
+  },
+  {
+    "id": 840,
+    "name": "Applin",
+    "gender_rate": 4
+  },
+  {
+    "id": 841,
+    "name": "Flapple",
+    "gender_rate": 4
+  },
+  {
+    "id": 842,
+    "name": "Appletun",
+    "gender_rate": 4
+  },
+  {
+    "id": 843,
+    "name": "Silicobra",
+    "gender_rate": 4
+  },
+  {
+    "id": 844,
+    "name": "Sandaconda",
+    "gender_rate": 4
+  },
+  {
+    "id": 845,
+    "name": "Cramorant",
+    "gender_rate": 4
+  },
+  {
+    "id": 846,
+    "name": "Arrokuda",
+    "gender_rate": 4
+  },
+  {
+    "id": 847,
+    "name": "Barraskewda",
+    "gender_rate": 4
+  },
+  {
+    "id": 848,
+    "name": "Toxel",
+    "gender_rate": 4
+  },
+  {
+    "id": 849,
+    "name": "Toxtricity",
+    "gender_rate": 4
+  },
+  {
+    "id": 850,
+    "name": "Sizzlipede",
+    "gender_rate": 4
+  },
+  {
+    "id": 851,
+    "name": "Centiskorch",
+    "gender_rate": 4
+  },
+  {
+    "id": 852,
+    "name": "Clobbopus",
+    "gender_rate": 4
+  },
+  {
+    "id": 853,
+    "name": "Grapploct",
+    "gender_rate": 4
+  },
+  {
+    "id": 854,
+    "name": "Sinistea",
+    "gender_rate": -1
+  },
+  {
+    "id": 855,
+    "name": "Polteageist",
+    "gender_rate": -1
+  },
+  {
+    "id": 856,
+    "name": "Hatenna",
+    "gender_rate": 8
+  },
+  {
+    "id": 857,
+    "name": "Hattrem",
+    "gender_rate": 8
+  },
+  {
+    "id": 858,
+    "name": "Hatterene",
+    "gender_rate": 8
+  },
+  {
+    "id": 859,
+    "name": "Impidimp",
+    "gender_rate": 0
+  },
+  {
+    "id": 860,
+    "name": "Morgrem",
+    "gender_rate": 0
+  },
+  {
+    "id": 861,
+    "name": "Grimmsnarl",
+    "gender_rate": 0
+  },
+  {
+    "id": 862,
+    "name": "Obstagoon",
+    "gender_rate": 4
+  },
+  {
+    "id": 863,
+    "name": "Perrserker",
+    "gender_rate": 4
+  },
+  {
+    "id": 864,
+    "name": "Cursola",
+    "gender_rate": 6
+  },
+  {
+    "id": 865,
+    "name": "Sirfetch’d",
+    "gender_rate": 4
+  },
+  {
+    "id": 866,
+    "name": "Mr. Rime",
+    "gender_rate": 4
+  },
+  {
+    "id": 867,
+    "name": "Runerigus",
+    "gender_rate": 4
+  },
+  {
+    "id": 868,
+    "name": "Milcery",
+    "gender_rate": 8
+  },
+  {
+    "id": 869,
+    "name": "Alcremie",
+    "gender_rate": 8
+  },
+  {
+    "id": 870,
+    "name": "Falinks",
+    "gender_rate": -1
+  },
+  {
+    "id": 871,
+    "name": "Pincurchin",
+    "gender_rate": 4
+  },
+  {
+    "id": 872,
+    "name": "Snom",
+    "gender_rate": 4
+  },
+  {
+    "id": 873,
+    "name": "Frosmoth",
+    "gender_rate": 4
+  },
+  {
+    "id": 874,
+    "name": "Stonjourner",
+    "gender_rate": 4
+  },
+  {
+    "id": 875,
+    "name": "Eiscue",
+    "gender_rate": 4
+  },
+  {
+    "id": 876,
+    "name": "Indeedee",
+    "gender_rate": 4
+  },
+  {
+    "id": 877,
+    "name": "Morpeko",
+    "gender_rate": 4
+  },
+  {
+    "id": 878,
+    "name": "Cufant",
+    "gender_rate": 4
+  },
+  {
+    "id": 879,
+    "name": "Copperajah",
+    "gender_rate": 4
+  },
+  {
+    "id": 880,
+    "name": "Dracozolt",
+    "gender_rate": -1
+  },
+  {
+    "id": 881,
+    "name": "Arctozolt",
+    "gender_rate": -1
+  },
+  {
+    "id": 882,
+    "name": "Dracovish",
+    "gender_rate": -1
+  },
+  {
+    "id": 883,
+    "name": "Arctovish",
+    "gender_rate": -1
+  },
+  {
+    "id": 884,
+    "name": "Duraludon",
+    "gender_rate": 4
+  },
+  {
+    "id": 885,
+    "name": "Dreepy",
+    "gender_rate": 4
+  },
+  {
+    "id": 886,
+    "name": "Drakloak",
+    "gender_rate": 4
+  },
+  {
+    "id": 887,
+    "name": "Dragapult",
+    "gender_rate": 4
+  },
+  {
+    "id": 888,
+    "name": "Zacian",
+    "gender_rate": -1
+  },
+  {
+    "id": 889,
+    "name": "Zamazenta",
+    "gender_rate": -1
+  },
+  {
+    "id": 890,
+    "name": "Eternatus",
+    "gender_rate": -1
+  },
+  {
+    "id": 891,
+    "name": "Kubfu",
+    "gender_rate": 1
+  },
+  {
+    "id": 892,
+    "name": "Urshifu",
+    "gender_rate": 1
+  },
+  {
+    "id": 893,
+    "name": "Zarude",
+    "gender_rate": -1
+  },
+  {
+    "id": 894,
+    "name": "Regieleki",
+    "gender_rate": -1
+  },
+  {
+    "id": 895,
+    "name": "Regidrago",
+    "gender_rate": -1
+  },
+  {
+    "id": 896,
+    "name": "Glastrier",
+    "gender_rate": -1
+  },
+  {
+    "id": 897,
+    "name": "Spectrier",
+    "gender_rate": -1
+  },
+  {
+    "id": 898,
+    "name": "Calyrex",
+    "gender_rate": -1
+  },
+  {
+    "id": 899,
+    "name": "Wyrdeer",
+    "gender_rate": 4
+  },
+  {
+    "id": 900,
+    "name": "Kleavor",
+    "gender_rate": 4
+  },
+  {
+    "id": 901,
+    "name": "Ursaluna",
+    "gender_rate": 4
+  },
+  {
+    "id": 902,
+    "name": "Basculegion",
+    "gender_rate": 4
+  },
+  {
+    "id": 903,
+    "name": "Sneasler",
+    "gender_rate": 4
+  },
+  {
+    "id": 904,
+    "name": "Overqwil",
+    "gender_rate": 4
+  },
+  {
+    "id": 905,
+    "name": "Enamorus",
+    "gender_rate": 8
+  },
+  {
+    "id": 906,
+    "name": "Sprigatito",
+    "gender_rate": 1
+  },
+  {
+    "id": 907,
+    "name": "Floragato",
+    "gender_rate": 1
+  },
+  {
+    "id": 908,
+    "name": "Meowscarada",
+    "gender_rate": 1
+  },
+  {
+    "id": 909,
+    "name": "Fuecoco",
+    "gender_rate": 1
+  },
+  {
+    "id": 910,
+    "name": "Crocalor",
+    "gender_rate": 1
+  },
+  {
+    "id": 911,
+    "name": "Skeledirge",
+    "gender_rate": 1
+  },
+  {
+    "id": 912,
+    "name": "Quaxly",
+    "gender_rate": 1
+  },
+  {
+    "id": 913,
+    "name": "Quaxwell",
+    "gender_rate": 1
+  },
+  {
+    "id": 914,
+    "name": "Quaquaval",
+    "gender_rate": 1
+  },
+  {
+    "id": 915,
+    "name": "Lechonk",
+    "gender_rate": 4
+  },
+  {
+    "id": 916,
+    "name": "Oinkologne",
+    "gender_rate": 0
+  },
+  {
+    "id": 917,
+    "name": "Tarountula",
+    "gender_rate": 4
+  },
+  {
+    "id": 918,
+    "name": "Spidops",
+    "gender_rate": 4
+  },
+  {
+    "id": 919,
+    "name": "Nymble",
+    "gender_rate": 4
+  },
+  {
+    "id": 920,
+    "name": "Lokix",
+    "gender_rate": 4
+  },
+  {
+    "id": 921,
+    "name": "Pawmi",
+    "gender_rate": 4
+  },
+  {
+    "id": 922,
+    "name": "Pawmo",
+    "gender_rate": 4
+  },
+  {
+    "id": 923,
+    "name": "Pawmot",
+    "gender_rate": 4
+  },
+  {
+    "id": 924,
+    "name": "Tandemaus",
+    "gender_rate": -1
+  },
+  {
+    "id": 925,
+    "name": "Maushold",
+    "gender_rate": -1
+  },
+  {
+    "id": 926,
+    "name": "Fidough",
+    "gender_rate": 4
+  },
+  {
+    "id": 927,
+    "name": "Dachsbun",
+    "gender_rate": 4
+  },
+  {
+    "id": 928,
+    "name": "Smoliv",
+    "gender_rate": 4
+  },
+  {
+    "id": 929,
+    "name": "Dolliv",
+    "gender_rate": 4
+  },
+  {
+    "id": 930,
+    "name": "Arboliva",
+    "gender_rate": 4
+  },
+  {
+    "id": 931,
+    "name": "Squawkabilly",
+    "gender_rate": 4
+  },
+  {
+    "id": 932,
+    "name": "Nacli",
+    "gender_rate": 4
+  },
+  {
+    "id": 933,
+    "name": "Naclstack",
+    "gender_rate": 4
+  },
+  {
+    "id": 934,
+    "name": "Garganacl",
+    "gender_rate": 4
+  },
+  {
+    "id": 935,
+    "name": "Charcadet",
+    "gender_rate": 4
+  },
+  {
+    "id": 936,
+    "name": "Armarouge",
+    "gender_rate": 4
+  },
+  {
+    "id": 937,
+    "name": "Ceruledge",
+    "gender_rate": 4
+  },
+  {
+    "id": 938,
+    "name": "Tadbulb",
+    "gender_rate": 4
+  },
+  {
+    "id": 939,
+    "name": "Bellibolt",
+    "gender_rate": 4
+  },
+  {
+    "id": 940,
+    "name": "Wattrel",
+    "gender_rate": 4
+  },
+  {
+    "id": 941,
+    "name": "Kilowattrel",
+    "gender_rate": 4
+  },
+  {
+    "id": 942,
+    "name": "Maschiff",
+    "gender_rate": 4
+  },
+  {
+    "id": 943,
+    "name": "Mabosstiff",
+    "gender_rate": 4
+  },
+  {
+    "id": 944,
+    "name": "Shroodle",
+    "gender_rate": 4
+  },
+  {
+    "id": 945,
+    "name": "Grafaiai",
+    "gender_rate": 4
+  },
+  {
+    "id": 946,
+    "name": "Bramblin",
+    "gender_rate": 4
+  },
+  {
+    "id": 947,
+    "name": "Brambleghast",
+    "gender_rate": 4
+  },
+  {
+    "id": 948,
+    "name": "Toedscool",
+    "gender_rate": 4
+  },
+  {
+    "id": 949,
+    "name": "Toedscruel",
+    "gender_rate": 4
+  },
+  {
+    "id": 950,
+    "name": "Klawf",
+    "gender_rate": 4
+  },
+  {
+    "id": 951,
+    "name": "Capsakid",
+    "gender_rate": 4
+  },
+  {
+    "id": 952,
+    "name": "Scovillain",
+    "gender_rate": 4
+  },
+  {
+    "id": 953,
+    "name": "Rellor",
+    "gender_rate": 4
+  },
+  {
+    "id": 954,
+    "name": "Rabsca",
+    "gender_rate": 4
+  },
+  {
+    "id": 955,
+    "name": "Flittle",
+    "gender_rate": 4
+  },
+  {
+    "id": 956,
+    "name": "Espathra",
+    "gender_rate": 4
+  },
+  {
+    "id": 957,
+    "name": "Tinkatink",
+    "gender_rate": 8
+  },
+  {
+    "id": 958,
+    "name": "Tinkatuff",
+    "gender_rate": 8
+  },
+  {
+    "id": 959,
+    "name": "Tinkaton",
+    "gender_rate": 8
+  },
+  {
+    "id": 960,
+    "name": "Wiglett",
+    "gender_rate": 4
+  },
+  {
+    "id": 961,
+    "name": "Wugtrio",
+    "gender_rate": 4
+  },
+  {
+    "id": 962,
+    "name": "Bombirdier",
+    "gender_rate": 4
+  },
+  {
+    "id": 963,
+    "name": "Finizen",
+    "gender_rate": 4
+  },
+  {
+    "id": 964,
+    "name": "Palafin",
+    "gender_rate": 4
+  },
+  {
+    "id": 965,
+    "name": "Varoom",
+    "gender_rate": 4
+  },
+  {
+    "id": 966,
+    "name": "Revavroom",
+    "gender_rate": 4
+  },
+  {
+    "id": 967,
+    "name": "Cyclizar",
+    "gender_rate": 4
+  },
+  {
+    "id": 968,
+    "name": "Orthworm",
+    "gender_rate": 4
+  },
+  {
+    "id": 969,
+    "name": "Glimmet",
+    "gender_rate": 4
+  },
+  {
+    "id": 970,
+    "name": "Glimmora",
+    "gender_rate": 4
+  },
+  {
+    "id": 971,
+    "name": "Greavard",
+    "gender_rate": 4
+  },
+  {
+    "id": 972,
+    "name": "Houndstone",
+    "gender_rate": 4
+  },
+  {
+    "id": 973,
+    "name": "Flamigo",
+    "gender_rate": 4
+  },
+  {
+    "id": 974,
+    "name": "Cetoddle",
+    "gender_rate": 4
+  },
+  {
+    "id": 975,
+    "name": "Cetitan",
+    "gender_rate": 4
+  },
+  {
+    "id": 976,
+    "name": "Veluza",
+    "gender_rate": 4
+  },
+  {
+    "id": 977,
+    "name": "Dondozo",
+    "gender_rate": 4
+  },
+  {
+    "id": 978,
+    "name": "Tatsugiri",
+    "gender_rate": 4
+  },
+  {
+    "id": 979,
+    "name": "Annihilape",
+    "gender_rate": 4
+  },
+  {
+    "id": 980,
+    "name": "Clodsire",
+    "gender_rate": 4
+  },
+  {
+    "id": 981,
+    "name": "Farigiraf",
+    "gender_rate": 4
+  },
+  {
+    "id": 982,
+    "name": "Dudunsparce",
+    "gender_rate": 4
+  },
+  {
+    "id": 983,
+    "name": "Kingambit",
+    "gender_rate": 4
+  },
+  {
+    "id": 984,
+    "name": "Great Tusk",
+    "gender_rate": -1
+  },
+  {
+    "id": 985,
+    "name": "Scream Tail",
+    "gender_rate": -1
+  },
+  {
+    "id": 986,
+    "name": "Brute Bonnet",
+    "gender_rate": -1
+  },
+  {
+    "id": 987,
+    "name": "Flutter Mane",
+    "gender_rate": -1
+  },
+  {
+    "id": 988,
+    "name": "Slither Wing",
+    "gender_rate": -1
+  },
+  {
+    "id": 989,
+    "name": "Sandy Shocks",
+    "gender_rate": -1
+  },
+  {
+    "id": 990,
+    "name": "Iron Treads",
+    "gender_rate": -1
+  },
+  {
+    "id": 991,
+    "name": "Iron Bundle",
+    "gender_rate": -1
+  },
+  {
+    "id": 992,
+    "name": "Iron Hands",
+    "gender_rate": -1
+  },
+  {
+    "id": 993,
+    "name": "Iron Jugulis",
+    "gender_rate": -1
+  },
+  {
+    "id": 994,
+    "name": "Iron Moth",
+    "gender_rate": -1
+  },
+  {
+    "id": 995,
+    "name": "Iron Thorns",
+    "gender_rate": -1
+  },
+  {
+    "id": 996,
+    "name": "Frigibax",
+    "gender_rate": 4
+  },
+  {
+    "id": 997,
+    "name": "Arctibax",
+    "gender_rate": 4
+  },
+  {
+    "id": 998,
+    "name": "Baxcalibur",
+    "gender_rate": 4
+  },
+  {
+    "id": 999,
+    "name": "Gimmighoul",
+    "gender_rate": -1
+  },
+  {
+    "id": 1000,
+    "name": "Gholdengo",
+    "gender_rate": -1
+  },
+  {
+    "id": 1001,
+    "name": "Wo-Chien",
+    "gender_rate": -1
+  },
+  {
+    "id": 1002,
+    "name": "Chien-Pao",
+    "gender_rate": -1
+  },
+  {
+    "id": 1003,
+    "name": "Ting-Lu",
+    "gender_rate": -1
+  },
+  {
+    "id": 1004,
+    "name": "Chi-Yu",
+    "gender_rate": -1
+  },
+  {
+    "id": 1005,
+    "name": "Roaring Moon",
+    "gender_rate": -1
+  },
+  {
+    "id": 1006,
+    "name": "Iron Valiant",
+    "gender_rate": -1
+  },
+  {
+    "id": 1007,
+    "name": "Koraidon",
+    "gender_rate": -1
+  },
+  {
+    "id": 1008,
+    "name": "Miraidon",
+    "gender_rate": -1
+  },
+  {
+    "id": 1009,
+    "name": "Walking Wake",
+    "gender_rate": -1
+  },
+  {
+    "id": 1010,
+    "name": "Iron Leaves",
+    "gender_rate": -1
+  },
+  {
+    "id": 1011,
+    "name": "Dipplin",
+    "gender_rate": 4
+  },
+  {
+    "id": 1012,
+    "name": "Poltchageist",
+    "gender_rate": -1
+  },
+  {
+    "id": 1013,
+    "name": "Sinistcha",
+    "gender_rate": -1
+  },
+  {
+    "id": 1014,
+    "name": "Okidogi",
+    "gender_rate": 0
+  },
+  {
+    "id": 1015,
+    "name": "Munkidori",
+    "gender_rate": 0
+  },
+  {
+    "id": 1016,
+    "name": "Fezandipiti",
+    "gender_rate": 0
+  },
+  {
+    "id": 1017,
+    "name": "Ogerpon",
+    "gender_rate": 8
+  },
+  {
+    "id": 1018,
+    "name": "Archaludon",
+    "gender_rate": 4
+  },
+  {
+    "id": 1019,
+    "name": "Hydrapple",
+    "gender_rate": 4
+  },
+  {
+    "id": 1020,
+    "name": "Gouging Fire",
+    "gender_rate": -1
+  },
+  {
+    "id": 1021,
+    "name": "Raging Bolt",
+    "gender_rate": -1
+  },
+  {
+    "id": 1022,
+    "name": "Iron Boulder",
+    "gender_rate": -1
+  },
+  {
+    "id": 1023,
+    "name": "Iron Crown",
+    "gender_rate": -1
+  },
+  {
+    "id": 1024,
+    "name": "Terapagos",
+    "gender_rate": 4
+  },
+  {
+    "id": 1025,
+    "name": "Pecharunt",
+    "gender_rate": -1
+  }
+]

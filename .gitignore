@@ -1,0 +1,33 @@
+# Private device data and local stop switch
+runs/
+*.ocr.json
+*.jsonl
+*.log
+*.png
+!tests/fixtures/gender_female.png
+!tests/fixtures/gender_male.png
+!tests/fixtures/nickname_female.png
+!tests/fixtures/nickname_male.png
+!docs/toolbox.png
+STOP
+
+# Local builds and Python environments
+.venv/
+__pycache__/
+*.py[cod]
+.coverage
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+tools/ocr
+
+# Machine-specific files
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/

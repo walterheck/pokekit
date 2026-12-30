@@ -1,0 +1,33 @@
+{
+  "provider": "PokeAPI community dataset (not an official Pokemon GO account API)",
+  "repository": "https://github.com/PokeAPI/pokeapi",
+  "commit": "d4f9a4af58ade123fbc0558f68b1c69daa97d9e4",
+  "retrieved_at": "2026-09-05T16:09:56.370723+00:00",
+  "language": {
+    "id": 9,
+    "identifier": "en"
+  },
+  "record_count": 1025,
+  "fields": {
+    "id": "pokemon_species.csv:id",
+    "name": "pokemon_species_names.csv:name where local_language_id=9",
+    "gender_rate": "pokemon_species.csv:gender_rate"
+  },
+  "gender_rate": "Chance of being female in eighths; -1 genderless, 0 male-only, 8 female-only, remaining values variable.",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/d4f9a4af58ade123fbc0558f68b1c69daa97d9e4/data/v2/csv/pokemon_species_names.csv",
+      "sha256": "820cde17074cdb1c2b0595c997fb8f998e773bd5da3bb525dec85703c86c5fd9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/d4f9a4af58ade123fbc0558f68b1c69daa97d9e4/data/v2/csv/pokemon_species.csv",
+      "sha256": "9878f19c0637095cdd9a4134b4aac8fb2b64776d3bdc599aa68f15c3a011b87c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/d4f9a4af58ade123fbc0558f68b1c69daa97d9e4/data/v2/csv/languages.csv",
+      "sha256": "fbb60019a6a461783d5671a995d5f590db61792a273e90faa0ed630d102a19b8"
+    }
+  ],
+  "matching": "Only Unicode NFC normalization. Case, whitespace, apostrophe style, punctuation and gender symbols must match exactly. No fuzzy matching or aliases.",
+  "limitations": "Species catalogue includes species not available in Pokemon GO. A nickname equal to another canonical species name cannot be identified as custom from text alone."
+}

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+vendor/scrcpy/scrcpy-server-v4.0 binary
+vendor/scrcpy/*.txt -text
+vendor/scrcpy/LICENSE -text whitespace=-blank-at-eof
+data/LICENSE.md -text

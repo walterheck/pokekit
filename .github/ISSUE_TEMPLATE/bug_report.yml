@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem with PokéKit.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security issues, use **Security → Report a vulnerability** instead.
+        This issue is public. Do not include screenshots, logs, OCR output,
+        trainer names, friend codes, locations, device identifiers or secrets.
+        Use fictional examples. You do not need to repeat a live action.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the PokéKit commit or version, macOS and Python versions. For phone issues, add Android and game versions and display resolution if known.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the starting screen, tool, settings and sequence of events.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed behavior
+      description: Include any stop or skip reason in your own words. Mention whether the action appeared to complete.
+    validations:
+      required: true
