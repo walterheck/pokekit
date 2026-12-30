@@ -1,88 +1,39 @@
 # PokéKit
 
-[![Checks](https://github.com/walterheck/pokekit/actions/workflows/checks.yml/badge.svg)](https://github.com/walterheck/pokekit/actions/workflows/checks.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+Open and send Pokémon GO gifts, add stickers, and preview nicknames based
+on appraisals. PokéKit runs on your Mac and controls your Android phone over USB.
 
-PokéKit is a local Mac app for managing Pokémon GO nicknames and gifts on a
-USB-connected Android phone. It reads the screen with Apple Vision and uses
-Android Debug Bridge (ADB) to interact with the game. Your phone stays in
-view and you choose when to start and stop.
+**[Set up PokéKit on your Mac and phone →](docs/setup.md)**
 
-![PokéKit showing Open & send with ten friends and optional stickers on a simulated Pixel](docs/toolbox.png)
+PokéKit expects Pokémon GO in English, in portrait at **1080 × 2404**.
+It was built for the Pixel 10 Pro XL.
 
-## What it does
+![PokéKit with Open & send selected and stickers turned on](docs/toolbox.png)
 
-- **IV Renamer** reads appraisal bars and previews names such as `Pikachu♀98`.
-  It preserves custom names and checks the Pokémon's identity before saving.
-- **Open & send** opens an incoming gift when present, sends a postcard when
-  possible, then swipes to the next friend. Add a sticker automatically or
-  leave stickers off. When it recognizes the opening limit or an empty gift
-  inventory, it continues with the remaining action.
-- **Open gifts** and **Send gifts** work independently. Choose a batch or
-  review a single postcard before acting.
-- **Run history** shows each friend's results, sticker status, skip reasons
-  and unverified actions. Check uncertain outcomes on the phone before retrying.
+## Preview a nickname
 
-> [!IMPORTANT]
-> PokéKit is unofficial. Automation may violate the
-> [game's terms of service](https://explore.scopely.com/terms?hl=en) and put
-> your account at risk. Gift actions cannot be undone. Sending a postcard
-> shares its PokéStop location with the recipient.
+1. On your phone, open a Pokémon with its original name.
+2. On your Mac, select **IV Renamer → Preview** and set **Pokémon limit** to **1**.
+3. Click **Start preview**. You'll see a suggestion like `Pikachu♀98` for a
+   female Pikachu with 98% IVs. Preview leaves the name unchanged.
 
-## Quick start
+## Try gifts with one friend
 
-You need a Mac with Python 3.12 or newer, Git, Make and the Swift compiler
-(from Xcode or its Command Line Tools). For phone access, install
-[Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
-and put `adb` on your `PATH`.
+1. Open a friend on your phone. Leave any incoming postcard visible.
+2. Choose **Open & send**, set **Friend limit** to **1** and decide whether
+   to **Include a sticker**.
+3. Click **Start gift run** and review the confirmation. PokéKit opens any
+   incoming gift and sends one if possible.
 
-```sh
-git clone https://github.com/walterheck/pokekit.git
-cd pokekit
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-make build-ocr
-make doctor ARGS="--local"
-make app
-```
+Raise the limit to visit more friends automatically. **Run history** shows
+each result and skip reason.
 
-Open [127.0.0.1:8765](http://127.0.0.1:8765/) if your browser doesn't open
-automatically. Leave the terminal running. On later launches you can
-double-click [PokéKit.command](PokéKit.command) in Finder.
+**Click Stop run before closing the tab.** The app keeps working if you
+just close the browser.
 
-### First use
+> PokéKit is unofficial. Automation may put your account at risk under the
+> [game rules](https://explore.scopely.com/terms?hl=en). Gift actions are
+> permanent and sent postcards share the PokéStop location.
 
-1. **Check the display.** Recognition is calibrated for the English game on a
-   Pixel 10 Pro XL at **1080 × 2404 in portrait**. Other displays, scaling
-   settings and game updates can change what the app sees. See the
-   [device validation notes](docs/guide.md#device-validation-for-gifts).
-2. **Connect your phone.** Enable USB debugging, connect by USB and authorize
-   your Mac on the phone. Select the phone in PokéKit. For a read-only
-   readiness check, open a Pokémon detail page and run `make doctor`.
-3. **Start small.** Try **IV Renamer → Preview** with a limit of one. Preview
-   operates the phone without saving. For gifts, open the first friend in
-   your chosen order or use **Single gift → Scan postcard** for a read-only scan.
-
-Use **Stop run** or run `touch STOP` in the project directory to request a
-graceful stop. Closing the tab leaves a run active. Remove the `STOP` file
-before restarting. **The CLI command `make run` saves nicknames with no
-count limit by default.**
-
-## Privacy and troubleshooting
-
-The web app listens on loopback. Recognition runs locally. The ignored
-`runs/` directory can contain trainer names, device identifiers, screenshots
-and OCR text. Keep it private. Renaming uses the phone clipboard and attempts
-to restore readable plain text. Review the [user guide](docs/guide.md) for
-[automatic gifts](docs/guide.md#automatic-gifts), [naming rules](docs/guide.md#naming-rules)
-and [logs and recovery](docs/guide.md#processing-logs-and-stopping).
-
-## Contribute
-
-Run `make check` for offline tests and syntax checks. On macOS, run
-`make test-integration` after building the OCR helper. Both suites work
-without a phone. See [Contributing](CONTRIBUTING.md) and
-[private security reporting](SECURITY.md).
-
-PokéKit is [MIT licensed](LICENSE). The bundled species data and scrcpy
-server retain their [third-party licenses](THIRD_PARTY.md).
+[Advanced guide](docs/guide.md) · [Contributing](CONTRIBUTING.md) ·
+[Security](SECURITY.md) · [MIT license](LICENSE) · [Third-party notices](THIRD_PARTY.md)

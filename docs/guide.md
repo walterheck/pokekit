@@ -1,11 +1,17 @@
-# PokéKit user guide
+# PokéKit advanced guide
 
-[Back to PokéKit](../README.md)
+[Back to PokéKit](../README.md) · [First-time setup](setup.md)
 
-PokéKit is a small local Mac app for a USB-connected Android phone. It includes
-the IV renamer, incoming and outgoing gift tools, device checks and recent runs.
-It reads the normal English Pokémon GO interface on a Pixel at **1080 × 2404**
-in portrait. The [command-line renamer](#run) remains available.
+| I want to… | Go to |
+| --- | --- |
+| Use the browser toolbox | [Launching the app and viewing history](#open-the-app) |
+| Manage gifts and stickers | [Automatic gifts](#automatic-gifts) or [a single postcard](#single-gift) |
+| Check device compatibility | [Gift checks](#device-validation-for-gifts) and [renamer calibration](#renamer-device-validation) |
+| Diagnose a problem | [Troubleshooting and privacy](#troubleshooting-and-privacy) |
+| Use the command line | [Local setup](#local-setup), [running the renamer](#run) and [continuous mode](#continuous-mode) |
+| Understand proposed names | [Naming rules](#naming-rules) |
+| Investigate a stopped run | [Logs and stopping](#processing-logs-and-stopping) and [offline replay](#offline-replay-and-performance) |
+| Change PokéKit | [Development and verification](#development-and-verification) and [dependencies](#sources-and-dependencies) |
 
 ## Open the app
 
@@ -172,6 +178,27 @@ The renamer was calibrated on a Pixel 10 Pro XL with Pokémon GO 0.425.1 at
 1080 × 2404 in portrait. A game update or a change to the phone's resolution,
 language or display scaling can invalidate recognition. Start with a supervised
 preview and review the proposed names before enabling saves.
+
+## Troubleshooting and privacy
+
+- **No phone connected.** Unlock the phone, check USB debugging, and look
+  for the authorization prompt. In the device menu click **Refresh devices**.
+  If Terminal can't find `adb`, check the [Platform-Tools installation](setup.md#1-prepare-your-mac).
+- **Setup check fails.** Start with `make doctor ARGS="--local"` in the
+  project folder. This checks the Mac without a phone. Then open a Pokémon
+  detail page on your phone and run `make doctor` to check the connection,
+  screen size and recognition. Neither command sends input.
+- **The tab closed mid-run.** Reopen [the toolbox](http://127.0.0.1:8765/)
+  to check progress. Use **Stop run** or create a stop marker with
+  `touch STOP` in the project directory. Wait for the run to finish and
+  remove the marker before restarting.
+- **A gift is marked Unverified.** Check the friend on your phone before
+  starting another batch. The action may already have succeeded. Check
+  [how PokéKit verifies gifts](#automatic-gifts) for details.
+- **Sensitive data.** The app listens only on this Mac and uses Apple Vision
+  locally. The ignored `runs/` folder may contain trainer names, device
+  identifiers, screenshots and recognized text. Keep it private. Renaming
+  uses the phone's clipboard and attempts to restore readable plain text.
 
 ## Local setup
 

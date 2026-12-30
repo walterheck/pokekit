@@ -10,7 +10,7 @@ device serials and credentials. Use fictional names and generated images.
 
 ## Make a change
 
-1. Fork the repository, create a branch and follow the [setup guide](README.md#quick-start).
+1. Fork the repository, create a branch and follow the [local setup guide](docs/guide.md#local-setup).
 2. Keep the change focused. Add a regression test for a bug or cover the new
    behavior and its failure cases. Update the guide if the workflow changes.
 3. Run the relevant checks below. Open a pull request describing the change,
