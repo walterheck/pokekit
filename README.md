@@ -8,6 +8,20 @@ on appraisals. PokéKit runs on your Mac and controls your Android phone over US
 PokéKit expects Pokémon GO in English, in portrait at **1080 × 2404**.
 It was built for the Pixel 10 Pro XL.
 
+## Start the web interface
+
+After setup, open the `pokekit` folder in Finder and double-click
+**PokéKit.command**. Or run these commands in Terminal if you used the
+default install folder.
+
+```sh
+cd ~/pokekit
+make app
+```
+
+Keep the Terminal window open. The toolbox opens in your browser. If it
+doesn't, visit [http://127.0.0.1:8765/](http://127.0.0.1:8765/) on your Mac.
+
 ![PokéKit with Open & send selected and stickers turned on](docs/toolbox.png)
 
 ## Preview a nickname
